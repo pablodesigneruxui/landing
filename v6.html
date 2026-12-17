@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="es" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Nocturnos · Gestión inteligente para hostelería y ocio nocturno (v6 · MVP e inversores)</title>
+  <meta name="claude:search" content="Quinta versión de la landing de Nocturnos, dirigida a inversores: explica la oportunidad, las utilidades de las seis áreas, las ventajas, la organización de la plataforma (web, móvil, roles y flujo), el mercado objetivo y deja huecos marcados para modelo de negocio, tracción, hoja de ruta, equipo y ronda.">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Nocturnos para inversores: Nocturnos conecta personas, operaciones y finanzas en una única plataforma web y móvil para gestionar tu establecimiento con más control y menos complejidad. Solicita una demo.">
+  <meta name="theme-color" content="#080A10">
+  <link rel="canonical" href="https://www.nocturnos.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="Nocturnos · Run the night. Know your business.">
+  <meta property="og:description" content="Una plataforma. Todo tu negocio. Bajo control. Personas, operaciones y finanzas conectadas para hostelería y ocio nocturno.">
+  <meta property="og:url" content="https://www.nocturnos.com/">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23287EE6'/%3E%3Ccircle cx='15' cy='17' r='7.5' fill='white'/%3E%3Ccircle cx='19.5' cy='13' r='6.5' fill='%23287EE6'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="v2.css">
+  <link rel="stylesheet" href="v3.css">
+  <link rel="stylesheet" href="v4.css">
+  <link rel="stylesheet" href="v5.css">
+  <link rel="stylesheet" href="v6.css">
+  <script>document.documentElement.classList.remove('no-js');</script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"SoftwareApplication","name":"Nocturnos","applicationCategory":"BusinessApplication","operatingSystem":"Web, iOS, Android","description":"Plataforma de gestión para negocios de ocio nocturno y hostelería que conecta personas, operaciones y finanzas.","url":"https://www.nocturnos.com/"}
+  </script>
+</head>
+<body class="v2 v3 v4 v5 v6">
+<!-- Iconos: Phosphor Icons, peso regular (licencia MIT), regla de iconos del proyecto -->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+<symbol id="i-arrow-right" viewBox="0 0 256 256"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></symbol>
+<symbol id="i-arrows-clockwise" viewBox="0 0 256 256"><path d="M224,48V96a8,8,0,0,1-8,8H168a8,8,0,0,1,0-16h28.69L182.06,73.37a79.56,79.56,0,0,0-56.13-23.43h-.45A79.52,79.52,0,0,0,69.59,72.71,8,8,0,0,1,58.41,61.27a96,96,0,0,1,135,.79L208,76.69V48a8,8,0,0,1,16,0ZM186.41,183.29a80,80,0,0,1-112.47-.66L59.31,168H88a8,8,0,0,0,0-16H40a8,8,0,0,0-8,8v48a8,8,0,0,0,16,0V179.31l14.63,14.63A95.43,95.43,0,0,0,130,222.06h.53a95.36,95.36,0,0,0,67.07-27.33,8,8,0,0,0-11.18-11.44Z"/></symbol>
+<symbol id="i-bell" viewBox="0 0 256 256"><path d="M221.8,175.94C216.25,166.38,208,139.33,208,104a80,80,0,1,0-160,0c0,35.34-8.26,62.38-13.81,71.94A16,16,0,0,0,48,200H88.81a40,40,0,0,0,78.38,0H208a16,16,0,0,0,13.8-24.06ZM128,216a24,24,0,0,1-22.62-16h45.24A24,24,0,0,1,128,216ZM48,184c7.7-13.24,16-43.92,16-80a64,64,0,1,1,128,0c0,36.05,8.28,66.73,16,80Z"/></symbol>
+<symbol id="i-buildings" viewBox="0 0 256 256"><path d="M240,208H224V96a16,16,0,0,0-16-16H144V32a16,16,0,0,0-24.88-13.32L39.12,72A16,16,0,0,0,32,85.34V208H16a8,8,0,0,0,0,16H240a8,8,0,0,0,0-16ZM208,96V208H144V96ZM48,85.34,128,32V208H48ZM112,112v16a8,8,0,0,1-16,0V112a8,8,0,1,1,16,0Zm-32,0v16a8,8,0,0,1-16,0V112a8,8,0,1,1,16,0Zm0,56v16a8,8,0,0,1-16,0V168a8,8,0,0,1,16,0Zm32,0v16a8,8,0,0,1-16,0V168a8,8,0,0,1,16,0Z"/></symbol>
+<symbol id="i-caret-down" viewBox="0 0 256 256"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></symbol>
+<symbol id="i-cash-register" viewBox="0 0 256 256"><path d="M239.76,158.06,217.28,68.12A16,16,0,0,0,201.75,56H136V40a16,16,0,0,0-16-16H80A16,16,0,0,0,64,40V56H54.25A16,16,0,0,0,38.72,68.12L16.24,158.06A7.93,7.93,0,0,0,16,160v32a16,16,0,0,0,16,16H224a16,16,0,0,0,16-16V160A7.93,7.93,0,0,0,239.76,158.06ZM80,40h40V56H80ZM54.25,72h147.5l20,80H34.25ZM32,192V168H224v24ZM64,96a8,8,0,0,1,8-8H88a8,8,0,0,1,0,16H72A8,8,0,0,1,64,96Zm48,0a8,8,0,0,1,8-8h16a8,8,0,0,1,0,16H120A8,8,0,0,1,112,96Zm48,0a8,8,0,0,1,8-8h16a8,8,0,0,1,0,16H168A8,8,0,0,1,160,96ZM64,128a8,8,0,0,1,8-8H88a8,8,0,0,1,0,16H72A8,8,0,0,1,64,128Zm48,0a8,8,0,0,1,8-8h16a8,8,0,0,1,0,16H120A8,8,0,0,1,112,128Zm48,0a8,8,0,0,1,8-8h16a8,8,0,0,1,0,16H168A8,8,0,0,1,160,128Z"/></symbol>
+<symbol id="i-chart-line-up" viewBox="0 0 256 256"><path d="M232,208a8,8,0,0,1-8,8H32a8,8,0,0,1-8-8V48a8,8,0,0,1,16,0V156.69l50.34-50.35a8,8,0,0,1,11.32,0L128,132.69,180.69,80H160a8,8,0,0,1,0-16h40a8,8,0,0,1,8,8v40a8,8,0,0,1-16,0V91.31l-58.34,58.35a8,8,0,0,1-11.32,0L96,123.31l-56,56V200H224A8,8,0,0,1,232,208Z"/></symbol>
+<symbol id="i-chat-circle" viewBox="0 0 256 256"><path d="M128,24A104,104,0,0,0,36.18,176.88L24.83,210.93a16,16,0,0,0,20.24,20.24l34.05-11.35A104,104,0,1,0,128,24Zm0,192a87.87,87.87,0,0,1-44.06-11.81,8,8,0,0,0-6.54-.67L40,216,52.47,178.6a8,8,0,0,0-.66-6.54A88,88,0,1,1,128,216Z"/></symbol>
+<symbol id="i-check" viewBox="0 0 256 256"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></symbol>
+<symbol id="i-check-circle" viewBox="0 0 256 256"><path d="M173.66,98.34a8,8,0,0,1,0,11.32l-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35A8,8,0,0,1,173.66,98.34ZM232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"/></symbol>
+<symbol id="i-clock" viewBox="0 0 256 256"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm64-88a8,8,0,0,1-8,8H128a8,8,0,0,1-8-8V72a8,8,0,0,1,16,0v48h48A8,8,0,0,1,192,128Z"/></symbol>
+<symbol id="i-coins" viewBox="0 0 256 256"><path d="M184,89.57V84c0-25.08-37.83-44-88-44S8,58.92,8,84v40c0,20.89,26.25,37.49,64,42.46V172c0,25.08,37.83,44,88,44s88-18.92,88-44V132C248,111.3,222.58,94.68,184,89.57ZM232,132c0,13.22-30.79,28-72,28-3.73,0-7.43-.13-11.08-.37C170.49,151.77,184,139,184,124V105.74C213.87,110.19,232,122.27,232,132ZM72,150.25V126.46A183.74,183.74,0,0,0,96,128a183.74,183.74,0,0,0,24-1.54v23.79A163,163,0,0,1,96,152,163,163,0,0,1,72,150.25Zm96-40.32V124c0,8.39-12.41,17.4-32,22.87V123.5C148.91,120.37,159.84,115.71,168,109.93ZM96,56c41.21,0,72,14.78,72,28s-30.79,28-72,28S24,97.22,24,84,54.79,56,96,56ZM24,124V109.93c8.16,5.78,19.09,10.44,32,13.57v23.37C36.41,141.4,24,132.39,24,124Zm64,48v-4.17c2.63.1,5.29.17,8,.17,3.88,0,7.67-.13,11.39-.35A121.92,121.92,0,0,0,120,171.41v23.46C100.41,189.4,88,180.39,88,172Zm48,26.25V174.4a179.48,179.48,0,0,0,24,1.6,183.74,183.74,0,0,0,24-1.54v23.79a165.45,165.45,0,0,1-48,0Zm64-3.38V171.5c12.91-3.13,23.84-7.79,32-13.57V172C232,180.39,219.59,189.4,200,194.87Z"/></symbol>
+<symbol id="i-desktop" viewBox="0 0 256 256"><path d="M208,40H48A24,24,0,0,0,24,64V176a24,24,0,0,0,24,24h72v16H96a8,8,0,0,0,0,16h64a8,8,0,0,0,0-16H136V200h72a24,24,0,0,0,24-24V64A24,24,0,0,0,208,40ZM48,56H208a8,8,0,0,1,8,8v80H40V64A8,8,0,0,1,48,56ZM208,184H48a8,8,0,0,1-8-8V160H216v16A8,8,0,0,1,208,184Z"/></symbol>
+<symbol id="i-device-mobile" viewBox="0 0 256 256"><path d="M176,16H80A24,24,0,0,0,56,40V216a24,24,0,0,0,24,24h96a24,24,0,0,0,24-24V40A24,24,0,0,0,176,16ZM72,64H184V192H72Zm8-32h96a8,8,0,0,1,8,8v8H72V40A8,8,0,0,1,80,32Zm96,192H80a8,8,0,0,1-8-8v-8H184v8A8,8,0,0,1,176,224Z"/></symbol>
+<symbol id="i-files" viewBox="0 0 256 256"><path d="M213.66,66.34l-40-40A8,8,0,0,0,168,24H88A16,16,0,0,0,72,40V56H56A16,16,0,0,0,40,72V216a16,16,0,0,0,16,16H168a16,16,0,0,0,16-16V200h16a16,16,0,0,0,16-16V72A8,8,0,0,0,213.66,66.34ZM168,216H56V72h76.69L168,107.31v84.53c0,.06,0,.11,0,.16s0,.1,0,.16V216Zm32-32H184V104a8,8,0,0,0-2.34-5.66l-40-40A8,8,0,0,0,136,56H88V40h76.69L200,75.31Zm-56-32a8,8,0,0,1-8,8H88a8,8,0,0,1,0-16h48A8,8,0,0,1,144,152Zm0,32a8,8,0,0,1-8,8H88a8,8,0,0,1,0-16h48A8,8,0,0,1,144,184Z"/></symbol>
+<symbol id="i-fingerprint" viewBox="0 0 256 256"><path d="M72,128a134.63,134.63,0,0,1-14.16,60.47,8,8,0,1,1-14.32-7.12A118.8,118.8,0,0,0,56,128,71.73,71.73,0,0,1,83,71.8,8,8,0,1,1,93,84.29,55.76,55.76,0,0,0,72,128Zm56-8a8,8,0,0,0-8,8,184.12,184.12,0,0,1-23,89.1,8,8,0,0,0,14,7.76A200.19,200.19,0,0,0,136,128,8,8,0,0,0,128,120Zm0-32a40,40,0,0,0-40,40,8,8,0,0,0,16,0,24,24,0,0,1,48,0,214.09,214.09,0,0,1-20.51,92A8,8,0,1,0,146,226.83,230,230,0,0,0,168,128,40,40,0,0,0,128,88Zm0-64A104.11,104.11,0,0,0,24,128a87.76,87.76,0,0,1-5,29.33,8,8,0,0,0,15.09,5.33A103.9,103.9,0,0,0,40,128a88,88,0,0,1,176,0,282.24,282.24,0,0,1-5.29,54.45,8,8,0,0,0,6.3,9.4,8.22,8.22,0,0,0,1.55.15,8,8,0,0,0,7.84-6.45A298.37,298.37,0,0,0,232,128,104.12,104.12,0,0,0,128,24ZM94.4,152.17A8,8,0,0,0,85,158.42a151,151,0,0,1-17.21,45.44,8,8,0,0,0,13.86,8,166.67,166.67,0,0,0,19-50.25A8,8,0,0,0,94.4,152.17ZM128,56a72.85,72.85,0,0,0-9,.56,8,8,0,0,0,2,15.87A56.08,56.08,0,0,1,184,128a252.12,252.12,0,0,1-1.92,31A8,8,0,0,0,189,168a8.39,8.39,0,0,0,1,.06,8,8,0,0,0,7.92-7,266.48,266.48,0,0,0,2-33A72.08,72.08,0,0,0,128,56Zm57.93,128.25a8,8,0,0,0-9.75,5.75c-1.46,5.69-3.15,11.4-5,17a8,8,0,0,0,5,10.13,7.88,7.88,0,0,0,2.55.42,8,8,0,0,0,7.58-5.46c2-5.92,3.79-12,5.35-18.05A8,8,0,0,0,185.94,184.26Z"/></symbol>
+<symbol id="i-fork-knife" viewBox="0 0 256 256"><path d="M72,88V40a8,8,0,0,1,16,0V88a8,8,0,0,1-16,0ZM216,40V224a8,8,0,0,1-16,0V176H152a8,8,0,0,1-8-8,268.75,268.75,0,0,1,7.22-56.88c9.78-40.49,28.32-67.63,53.63-78.47A8,8,0,0,1,216,40ZM200,53.9c-32.17,24.57-38.47,84.42-39.7,106.1H200ZM119.89,38.69a8,8,0,1,0-15.78,2.63L112,88.63a32,32,0,0,1-64,0l7.88-47.31a8,8,0,1,0-15.78-2.63l-8,48A8.17,8.17,0,0,0,32,88a48.07,48.07,0,0,0,40,47.32V224a8,8,0,0,0,16,0V135.32A48.07,48.07,0,0,0,128,88a8.17,8.17,0,0,0-.11-1.31Z"/></symbol>
+<symbol id="i-globe" viewBox="0 0 256 256"><path d="M128,24h0A104,104,0,1,0,232,128,104.12,104.12,0,0,0,128,24Zm88,104a87.61,87.61,0,0,1-3.33,24H174.16a157.44,157.44,0,0,0,0-48h38.51A87.61,87.61,0,0,1,216,128ZM102,168H154a115.11,115.11,0,0,1-26,45A115.27,115.27,0,0,1,102,168Zm-3.9-16a140.84,140.84,0,0,1,0-48h59.88a140.84,140.84,0,0,1,0,48ZM40,128a87.61,87.61,0,0,1,3.33-24H81.84a157.44,157.44,0,0,0,0,48H43.33A87.61,87.61,0,0,1,40,128ZM154,88H102a115.11,115.11,0,0,1,26-45A115.27,115.27,0,0,1,154,88Zm52.33,0H170.71a135.28,135.28,0,0,0-22.3-45.6A88.29,88.29,0,0,1,206.37,88ZM107.59,42.4A135.28,135.28,0,0,0,85.29,88H49.63A88.29,88.29,0,0,1,107.59,42.4ZM49.63,168H85.29a135.28,135.28,0,0,0,22.3,45.6A88.29,88.29,0,0,1,49.63,168Zm98.78,45.6a135.28,135.28,0,0,0,22.3-45.6h35.66A88.29,88.29,0,0,1,148.41,213.6Z"/></symbol>
+
+
+<symbol id="i-list" viewBox="0 0 256 256"><path d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128ZM40,72H216a8,8,0,0,0,0-16H40a8,8,0,0,0,0,16ZM216,184H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Z"/></symbol>
+<symbol id="i-lock-key" viewBox="0 0 256 256"><path d="M128,112a28,28,0,0,0-8,54.83V184a8,8,0,0,0,16,0V166.83A28,28,0,0,0,128,112Zm0,40a12,12,0,1,1,12-12A12,12,0,0,1,128,152Zm80-72H176V56a48,48,0,0,0-96,0V80H48A16,16,0,0,0,32,96V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V96A16,16,0,0,0,208,80ZM96,56a32,32,0,0,1,64,0V80H96ZM208,208H48V96H208V208Z"/></symbol>
+<symbol id="i-martini" viewBox="0 0 256 256"><path d="M237.66,45.66A8,8,0,0,0,232,32H24a8,8,0,0,0-5.66,13.66L120,147.31V208H88a8,8,0,0,0,0,16h80a8,8,0,0,0,0-16H136V147.31ZM43.31,48H212.69l-16,16H59.31ZM128,132.69,75.31,80H180.69Z"/></symbol>
+<symbol id="i-music-notes" viewBox="0 0 256 256"><path d="M212.92,17.69a8,8,0,0,0-6.86-1.45l-128,32A8,8,0,0,0,72,56V166.08A36,36,0,1,0,88,196V110.25l112-28v51.83A36,36,0,1,0,216,164V24A8,8,0,0,0,212.92,17.69ZM52,216a20,20,0,1,1,20-20A20,20,0,0,1,52,216ZM88,93.75V62.25l112-28v31.5ZM180,184a20,20,0,1,1,20-20A20,20,0,0,1,180,184Z"/></symbol>
+<symbol id="i-package" viewBox="0 0 256 256"><path d="M223.68,66.15,135.68,18a15.88,15.88,0,0,0-15.36,0l-88,48.17a16,16,0,0,0-8.32,14v95.64a16,16,0,0,0,8.32,14l88,48.17a15.88,15.88,0,0,0,15.36,0l88-48.17a16,16,0,0,0,8.32-14V80.18A16,16,0,0,0,223.68,66.15ZM128,32l80.34,44-29.77,16.3-80.35-44ZM128,120,47.66,76l33.9-18.56,80.34,44ZM40,90l80,43.78v85.79L40,175.82Zm176,85.78h0l-80,43.79V133.82l32-17.51V152a8,8,0,0,0,16,0V107.55L216,90v85.77Z"/></symbol>
+<symbol id="i-receipt" viewBox="0 0 256 256"><path d="M72,104a8,8,0,0,1,8-8h96a8,8,0,0,1,0,16H80A8,8,0,0,1,72,104Zm8,40h96a8,8,0,0,0,0-16H80a8,8,0,0,0,0,16ZM232,56V208a8,8,0,0,1-11.58,7.15L192,200.94l-28.42,14.21a8,8,0,0,1-7.16,0L128,200.94,99.58,215.15a8,8,0,0,1-7.16,0L64,200.94,35.58,215.15A8,8,0,0,1,24,208V56A16,16,0,0,1,40,40H216A16,16,0,0,1,232,56Zm-16,0H40V195.06l20.42-10.22a8,8,0,0,1,7.16,0L96,199.06l28.42-14.22a8,8,0,0,1,7.16,0L160,199.06l28.42-14.22a8,8,0,0,1,7.16,0L216,195.06Z"/></symbol>
+<symbol id="i-sliders" viewBox="0 0 256 256"><path d="M64,105V40a8,8,0,0,0-16,0v65a32,32,0,0,0,0,62v49a8,8,0,0,0,16,0V167a32,32,0,0,0,0-62Zm-8,47a16,16,0,1,1,16-16A16,16,0,0,1,56,152Zm80-95V40a8,8,0,0,0-16,0V57a32,32,0,0,0,0,62v97a8,8,0,0,0,16,0V119a32,32,0,0,0,0-62Zm-8,47a16,16,0,1,1,16-16A16,16,0,0,1,128,104Zm104,64a32.06,32.06,0,0,0-24-31V40a8,8,0,0,0-16,0v97a32,32,0,0,0,0,62v17a8,8,0,0,0,16,0V199A32.06,32.06,0,0,0,232,168Zm-32,16a16,16,0,1,1,16-16A16,16,0,0,1,200,184Z"/></symbol>
+<symbol id="i-squares-four" viewBox="0 0 256 256"><path d="M104,40H56A16,16,0,0,0,40,56v48a16,16,0,0,0,16,16h48a16,16,0,0,0,16-16V56A16,16,0,0,0,104,40Zm0,64H56V56h48v48Zm96-64H152a16,16,0,0,0-16,16v48a16,16,0,0,0,16,16h48a16,16,0,0,0,16-16V56A16,16,0,0,0,200,40Zm0,64H152V56h48v48Zm-96,32H56a16,16,0,0,0-16,16v48a16,16,0,0,0,16,16h48a16,16,0,0,0,16-16V152A16,16,0,0,0,104,136Zm0,64H56V152h48v48Zm96-64H152a16,16,0,0,0-16,16v48a16,16,0,0,0,16,16h48a16,16,0,0,0,16-16V152A16,16,0,0,0,200,136Zm0,64H152V152h48v48Z"/></symbol>
+<symbol id="i-stack" viewBox="0 0 256 256"><path d="M230.91,172A8,8,0,0,1,228,182.91l-96,56a8,8,0,0,1-8.06,0l-96-56A8,8,0,0,1,36,169.09l92,53.65,92-53.65A8,8,0,0,1,230.91,172ZM220,121.09l-92,53.65L36,121.09A8,8,0,0,0,28,134.91l96,56a8,8,0,0,0,8.06,0l96-56A8,8,0,1,0,220,121.09ZM24,80a8,8,0,0,1,4-6.91l96-56a8,8,0,0,1,8.06,0l96,56a8,8,0,0,1,0,13.82l-96,56a8,8,0,0,1-8.06,0l-96-56A8,8,0,0,1,24,80Zm23.88,0L128,126.74,208.12,80,128,33.26Z"/></symbol>
+<symbol id="i-table" viewBox="0 0 256 256"><path d="M224,48H32a8,8,0,0,0-8,8V192a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A8,8,0,0,0,224,48ZM40,112H80v32H40Zm56,0H216v32H96ZM216,64V96H40V64ZM40,160H80v32H40Zm176,32H96V160H216v32Z"/></symbol>
+<symbol id="i-truck" viewBox="0 0 256 256"><path d="M255.42,117l-14-35A15.93,15.93,0,0,0,226.58,72H192V64a8,8,0,0,0-8-8H32A16,16,0,0,0,16,72V184a16,16,0,0,0,16,16H49a32,32,0,0,0,62,0h50a32,32,0,0,0,62,0h17a16,16,0,0,0,16-16V120A7.94,7.94,0,0,0,255.42,117ZM192,88h34.58l9.6,24H192ZM32,72H176v64H32ZM80,208a16,16,0,1,1,16-16A16,16,0,0,1,80,208Zm81-24H111a32,32,0,0,0-62,0H32V152H176v12.31A32.11,32.11,0,0,0,161,184Zm31,24a16,16,0,1,1,16-16A16,16,0,0,1,192,208Zm48-24H223a32.06,32.06,0,0,0-31-24V128h48Z"/></symbol>
+<symbol id="i-users-three" viewBox="0 0 256 256"><path d="M244.8,150.4a8,8,0,0,1-11.2-1.6A51.6,51.6,0,0,0,192,128a8,8,0,0,1-7.37-4.89,8,8,0,0,1,0-6.22A8,8,0,0,1,192,112a24,24,0,1,0-23.24-30,8,8,0,1,1-15.5-4A40,40,0,1,1,219,117.51a67.94,67.94,0,0,1,27.43,21.68A8,8,0,0,1,244.8,150.4ZM190.92,212a8,8,0,1,1-13.84,8,57,57,0,0,0-98.16,0,8,8,0,1,1-13.84-8,72.06,72.06,0,0,1,33.74-29.92,48,48,0,1,1,58.36,0A72.06,72.06,0,0,1,190.92,212ZM128,176a32,32,0,1,0-32-32A32,32,0,0,0,128,176ZM72,120a8,8,0,0,0-8-8A24,24,0,1,1,87.24,82a8,8,0,1,0,15.5-4A40,40,0,1,0,37,117.51,67.94,67.94,0,0,0,9.6,139.19a8,8,0,1,0,12.8,9.61A51.6,51.6,0,0,1,64,128,8,8,0,0,0,72,120Z"/></symbol>
+<symbol id="i-wallet" viewBox="0 0 256 256"><path d="M216,64H56a8,8,0,0,1,0-16H192a8,8,0,0,0,0-16H56A24,24,0,0,0,32,56V184a24,24,0,0,0,24,24H216a16,16,0,0,0,16-16V80A16,16,0,0,0,216,64Zm0,128H56a8,8,0,0,1-8-8V78.63A23.84,23.84,0,0,0,56,80H216Zm-48-60a12,12,0,1,1,12,12A12,12,0,0,1,168,132Z"/></symbol>
+<symbol id="i-warning" viewBox="0 0 256 256"><path d="M236.8,188.09,149.35,36.22h0a24.76,24.76,0,0,0-42.7,0L19.2,188.09a23.51,23.51,0,0,0,0,23.72A24.35,24.35,0,0,0,40.55,224h174.9a24.35,24.35,0,0,0,21.33-12.19A23.51,23.51,0,0,0,236.8,188.09ZM222.93,203.8a8.5,8.5,0,0,1-7.48,4.2H40.55a8.5,8.5,0,0,1-7.48-4.2,7.59,7.59,0,0,1,0-7.72L120.52,44.21a8.75,8.75,0,0,1,15,0l87.45,151.87A7.59,7.59,0,0,1,222.93,203.8ZM120,144V104a8,8,0,0,1,16,0v40a8,8,0,0,1-16,0Zm20,36a12,12,0,1,1-12-12A12,12,0,0,1,140,180Z"/></symbol>
+<symbol id="i-x" viewBox="0 0 256 256"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"/></symbol>
+<symbol id="i-camera" viewBox="0 0 256 256"><path d="M208,56H180.28L166.65,35.56A8,8,0,0,0,160,32H96a8,8,0,0,0-6.65,3.56L75.71,56H48A24,24,0,0,0,24,80V192a24,24,0,0,0,24,24H208a24,24,0,0,0,24-24V80A24,24,0,0,0,208,56Zm8,136a8,8,0,0,1-8,8H48a8,8,0,0,1-8-8V80a8,8,0,0,1,8-8H80a8,8,0,0,0,6.66-3.56L100.28,48h55.43l13.63,20.44A8,8,0,0,0,176,72h32a8,8,0,0,1,8,8ZM128,88a44,44,0,1,0,44,44A44.05,44.05,0,0,0,128,88Zm0,72a28,28,0,1,1,28-28A28,28,0,0,1,128,160Z"/></symbol></svg>
+<a class="skip" href="#main">Saltar al contenido</a>
+
+<!-- 01 · NAVBAR -->
+<header class="nav" id="top">
+  <div class="container nav__inner">
+    <a href="#top" class="logo" aria-label="Nocturnos, ir al inicio"><img src="logo-nocturnos.png" alt="" width="190" height="12"></a>
+    <nav aria-label="Principal">
+      <ul class="nav__links">
+        <li><a href="#proyecto">Proyecto</a></li>
+        <li><a href="#plataforma">Plataforma</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--ghost btn--sm" href="https://nocturnos.itsquery.com" rel="noopener">Acceder</a>
+      <a class="btn btn--primary btn--sm" href="#contacto">Hablar con el equipo</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-drawer" aria-label="Abrir menú">
+        <svg class="ic i-open" aria-hidden="true"><use href="#i-list"/></svg>
+        <svg class="ic i-close" aria-hidden="true"><use href="#i-x"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="nav__drawer" id="nav-drawer">
+    <div class="container">
+      <a href="#proyecto">Proyecto</a>
+      <a href="#plataforma">Plataforma</a>
+      <a href="#contacto">Contacto</a>
+      <a class="btn btn--ghost" href="https://nocturnos.itsquery.com" rel="noopener">Acceder</a>
+      <a class="btn btn--primary" href="#contacto">Hablar con el equipo</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<div class="night">
+<canvas class="night__sky" id="night-sky" aria-hidden="true"></canvas>
+<section class="hero dark hero4 hero5" aria-labelledby="hero-title">
+  <div class="container">
+    <div class="hero__copy">
+      <h1 id="hero-title">La tecnología que transforma<br> <span>el ocio nocturno</span></h1>
+      <p class="lead">La plataforma que transforma la gestión de la hostelería y el ocio nocturno.<br> En fase MVP. Abiertos a inversión y alianzas estratégicas para impulsar nuestro crecimiento.</p>
+      <div class="hero__ctas">
+        <a class="btn btn--primary btn--lg" href="#contacto">Reservar reunión <svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+      </div>
+    </div>
+    <ul class="glance5" aria-label="Nocturnos de un vistazo">
+      <li><span>Qué es</span><b>Software de gestión</b><small>Plataforma SaaS web y móvil.</small></li>
+      <li><span>Para quién</span><b>Hostelería y noche</b><small>Discotecas, bares, restaurantes y grupos.</small></li>
+      <li><span>Qué resuelve</span><b>Gestión dispersa</b><small>Hojas, mensajes y papeles sueltos.</small></li>
+      <li><span>Cómo</span><b>Seis áreas conectadas</b><small>Un único lugar para todo el negocio.</small></li>
+    </ul>
+  </div>
+  <div class="show4 show5 show6" id="demo">
+    <div class="show4__stage">
+      <span class="sample-tag">Vista ilustrativa · datos de ejemplo</span>
+    <div class="app app6" data-app6 aria-label="Prototipo del panel de Nocturnos. Datos de ejemplo." role="region">
+      <div class="app__bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">app.nocturnos · Panel</span></div>
+      <nav class="app__side" aria-label="Áreas del panel">
+        <span class="logo"><img src="logo-nocturnos.png" alt="" width="120" height="8"></span>
+        <button class="app__nav is-on" type="button" data-view="panel" aria-current="page"><svg class="ic" aria-hidden="true"><use href="#i-squares-four"/></svg>Panel</button>
+        <small>Gestión</small>
+        <button class="app__nav" type="button" data-view="admin"><svg class="ic" aria-hidden="true"><use href="#i-buildings"/></svg>Administración</button>
+        <button class="app__nav" type="button" data-view="equipo"><svg class="ic" aria-hidden="true"><use href="#i-users-three"/></svg>Equipo y turnos</button>
+        <button class="app__nav" type="button" data-view="inventario"><svg class="ic" aria-hidden="true"><use href="#i-package"/></svg>Inventario</button>
+        <button class="app__nav" type="button" data-view="operaciones"><svg class="ic" aria-hidden="true"><use href="#i-cash-register"/></svg>Operaciones</button>
+        <button class="app__nav" type="button" data-view="finanzas"><svg class="ic" aria-hidden="true"><use href="#i-wallet"/></svg>Finanzas</button>
+        <button class="app__nav" type="button" data-view="informes"><svg class="ic" aria-hidden="true"><use href="#i-chart-line-up"/></svg>Informes</button>
+      </nav>
+      <div class="app__main" data-view-pane="panel" aria-live="polite">
+        <div class="app__top">
+          <div><h4>Buenas noches, Laura</h4><p>Resumen del establecimiento · Local de ejemplo</p></div>
+          <span class="chip chip--lime">● Turno en curso</span>
+        </div>
+        <div class="kpis">
+          <div class="kpi"><span>Ventas de la noche</span><strong>8.420 €</strong><em>Cierre pendiente</em></div>
+          <div class="kpi"><span>Personal en turno</span><strong>14 / 16</strong><em>2 por fichar</em></div>
+          <div class="kpi"><span>Propinas</span><strong>612 €</strong><em>Por repartir</em></div>
+          <div class="kpi"><span>Pagos pendientes</span><strong>3</strong><em>Proveedores</em></div>
+        </div>
+        <div class="panes">
+          <div class="pane">
+            <div class="pane__head">Ventas por hora <span class="chip">Hoy</span></div>
+            <svg class="chart" viewBox="0 0 400 140" preserveAspectRatio="none">
+              <defs><linearGradient id="g1" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#287EE6" stop-opacity=".28"/><stop offset="1" stop-color="#287EE6" stop-opacity="0"/></linearGradient></defs>
+              <g stroke="#E6E8F0" stroke-width="1"><line x1="0" y1="35" x2="400" y2="35"/><line x1="0" y1="70" x2="400" y2="70"/><line x1="0" y1="105" x2="400" y2="105"/></g>
+              <path d="M0,124 C40,118 60,110 90,96 C120,82 140,60 175,52 C210,44 235,26 270,22 C305,18 330,40 360,58 C380,70 392,82 400,88 L400,140 L0,140Z" fill="url(#g1)"/>
+              <path d="M0,124 C40,118 60,110 90,96 C120,82 140,60 175,52 C210,44 235,26 270,22 C305,18 330,40 360,58 C380,70 392,82 400,88" fill="none" stroke="#287EE6" stroke-width="2.5"/>
+              <path d="M0,130 C50,128 90,120 130,112 C170,104 210,92 250,90 C290,88 330,96 400,104" fill="none" stroke="#75B5FF" stroke-width="2" stroke-dasharray="5 5"/>
+              <circle cx="270" cy="22" r="5" fill="#fff" stroke="#287EE6" stroke-width="2.5"/>
+            </svg>
+          </div>
+          <div class="pane">
+            <div class="pane__head">Alertas <span class="chip chip--warn">2 nuevas</span></div>
+            <div class="rows">
+              <div class="row"><span class="dot"><svg class="ic"><use href="#i-package"/></svg></span><div class="grow"><b>Stock bajo</b><small>Revisar pedido a proveedor</small></div></div>
+              <div class="row"><span class="dot"><svg class="ic"><use href="#i-clock"/></svg></span><div class="grow"><b>Fichaje pendiente</b><small>2 personas del turno</small></div></div>
+              <div class="row"><span class="dot"><svg class="ic"><use href="#i-receipt"/></svg></span><div class="grow"><b>Cierre de caja</b><small>Al terminar el turno</small></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+      <div class="float6 float6--a" aria-hidden="true"><span class="dot"><svg class="ic"><use href="#i-users-three"/></svg></span><div><b>Turnos de la semana</b><small>Publicados para el equipo</small></div></div>
+      <div class="float6 float6--b" aria-hidden="true"><span class="dot"><svg class="ic"><use href="#i-package"/></svg></span><div><b>Stock bajo</b><small>Revisar pedido a proveedor</small></div></div>
+      <div class="float6 float6--c" aria-hidden="true"><span class="dot"><svg class="ic"><use href="#i-receipt"/></svg></span><div><b>Cierre de caja</b><small>Registrado al terminar el turno</small></div></div>
+    </div>
+    <p class="show6__hint">Prototipo: pulsa las áreas del menú lateral para navegar.</p>
+  </div>
+  <img class="skyline skyline6" src="skyline.png" alt="" width="1366" height="148">
+</section>
+</div>
+
+<section class="section tone-light opp5" id="oportunidad" aria-labelledby="opp-title">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">La oportunidad</p>
+      <h2 class="h2" id="opp-title">Un sector con mucha operativa y poco software propio.</h2>
+      <p class="lead">Los negocios de noche gestionan con hojas, mensajes y papeles. Nocturnos lo une todo.</p>
+    </div>
+    <div class="opp5__grid">
+      <div class="opp5__col opp5__col--before reveal">
+        <h3><svg class="ic" aria-hidden="true"><use href="#i-warning"/></svg>El problema</h3>
+        <ul>
+          <li><b>Información dispersa</b><span>Cada dato vive en un sitio distinto.</span></li>
+          <li><b>Procesos manuales</b><span>Turnos, cierres y pedidos a mano.</span></li>
+          <li><b>Equipos descoordinados</b><span>Los cambios no llegan a tiempo.</span></li>
+          <li><b>Decisiones a ciegas</b><span>Sin una visión completa del negocio.</span></li>
+        </ul>
+      </div>
+      <span class="vs__arrow" aria-hidden="true"><svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></span>
+      <div class="opp5__col opp5__col--after reveal">
+        <h3><svg class="ic" aria-hidden="true"><use href="#i-check-circle"/></svg>La solución</h3>
+        <ul>
+          <li><b>Todo en un lugar</b><span>Personas, operaciones y finanzas conectadas.</span></li>
+          <li><b>Procesos registrados</b><span>Turnos, fichajes, cierres y pedidos.</span></li>
+          <li><b>Equipo en sincronía</b><span>Horarios y fichajes en el móvil.</span></li>
+          <li><b>Decisiones con datos</b><span>Informes operativos y alertas.</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section tone-blue util5 util6" id="plataforma" aria-labelledby="util-title">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">Qué es Nocturnos</p>
+      <h2 class="h2" id="util-title">Seis áreas. Una sola plataforma.</h2>
+      <p class="lead">Personas, operaciones y finanzas, en web y móvil.</p>
+    </div>
+    <ul class="util5__grid">
+      <li class="reveal"><span class="module__icon" aria-hidden="true"><svg class="ic"><use href="#i-buildings"/></svg></span><h3><a href="#demo" data-open-view="admin">Administración</a></h3><p>Negocios, locales y permisos.</p><ul class="util5__tags"><li>Establecimientos</li><li>Accesos</li><li>Roles</li></ul></li>
+      <li class="reveal"><span class="module__icon" aria-hidden="true"><svg class="ic"><use href="#i-users-three"/></svg></span><h3><a href="#demo" data-open-view="equipo">Equipo y turnos</a></h3><p>Personal, horarios y fichajes.</p><ul class="util5__tags"><li>Horarios</li><li>Fichajes</li><li>Pagos al personal</li></ul></li>
+      <li class="reveal"><span class="module__icon" aria-hidden="true"><svg class="ic"><use href="#i-package"/></svg></span><h3><a href="#demo" data-open-view="inventario">Inventario y compras</a></h3><p>Stock, productos y proveedores.</p><ul class="util5__tags"><li>Stock</li><li>Productos</li><li>Pedidos</li></ul></li>
+      <li class="reveal"><span class="module__icon" aria-hidden="true"><svg class="ic"><use href="#i-cash-register"/></svg></span><h3><a href="#demo" data-open-view="operaciones">Operaciones y ventas</a></h3><p>Ventas, propinas y cierres.</p><ul class="util5__tags"><li>Ventas</li><li>Propinas</li><li>Cierres de caja</li></ul></li>
+      <li class="reveal"><span class="module__icon" aria-hidden="true"><svg class="ic"><use href="#i-wallet"/></svg></span><h3><a href="#demo" data-open-view="finanzas">Finanzas</a></h3><p>Gastos, pagos y saldos.</p><ul class="util5__tags"><li>Gastos</li><li>Pagos</li><li>Saldos pendientes</li></ul></li>
+      <li class="reveal"><span class="module__icon" aria-hidden="true"><svg class="ic"><use href="#i-chart-line-up"/></svg></span><h3><a href="#demo" data-open-view="informes">Informes y alertas</a></h3><p>Datos y avisos al momento.</p><ul class="util5__tags"><li>Informes</li><li>Alertas</li><li>Notificaciones</li></ul></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section dark tone-dark org5" id="organizacion" aria-labelledby="org-title">
+  <div class="container">
+    <div class="section-head section-head--center org5__head reveal">
+      <p class="eyebrow">Organización</p>
+      <h2 class="h2" id="org-title">Una plataforma. Dos formas de trabajar.</h2>
+      <p class="lead">La dirección decide en la web. El equipo trabaja en el móvil.</p>
+    </div>
+    <div class="org5__map reveal" role="img" aria-label="Esquema: la web para propietarios y gerencia y la app móvil para el equipo se conectan a la plataforma Nocturnos, con seis áreas.">
+      <div class="org5__node">
+        <div class="org5__top"><span class="org5__ic"><svg class="ic" aria-hidden="true"><use href="#i-desktop"/></svg></span><span class="org5__tag">Web</span></div>
+        <b>Para dirigir</b>
+        <small>Propietarios y gerencia</small>
+        <ul class="org5__list">
+          <li><svg class="ic" aria-hidden="true"><use href="#i-check-circle"/></svg>Todo el negocio a la vista</li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-check-circle"/></svg>Varios locales en un panel</li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-check-circle"/></svg>Equipos y operaciones</li>
+        </ul>
+      </div>
+      <span class="org5__link" aria-hidden="true"><i></i><svg class="ic"><use href="#i-arrows-clockwise"/></svg><i></i></span>
+      <div class="org5__core">
+        <span class="org5__badge">El núcleo</span>
+        <img src="logo-nocturnos.png" alt="" width="190" height="12">
+        <small>Seis áreas conectadas</small>
+        <ul class="org5__areas">
+          <li><svg class="ic" aria-hidden="true"><use href="#i-buildings"/></svg>Administración</li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-users-three"/></svg>Equipo</li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-package"/></svg>Inventario</li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-cash-register"/></svg>Operaciones</li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-wallet"/></svg>Finanzas</li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-chart-line-up"/></svg>Informes</li>
+        </ul>
+      </div>
+      <span class="org5__link" aria-hidden="true"><i></i><svg class="ic"><use href="#i-arrows-clockwise"/></svg><i></i></span>
+      <div class="org5__node">
+        <div class="org5__top"><span class="org5__ic"><svg class="ic" aria-hidden="true"><use href="#i-device-mobile"/></svg></span><span class="org5__tag">Móvil</span></div>
+        <b>Para el turno</b>
+        <small>Equipo de sala, barra y cocina</small>
+        <ul class="org5__list">
+          <li><svg class="ic" aria-hidden="true"><use href="#i-check-circle"/></svg>Horarios y turnos</li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-check-circle"/></svg>Fichaje en un toque</li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-check-circle"/></svg>Actividad del día</li>
+        </ul>
+      </div>
+    </div>
+    <div class="org5__row">
+      <div class="org5__card reveal">
+        <div class="org5__cardhead"><h3><svg class="ic" aria-hidden="true"><use href="#i-lock-key"/></svg>Cada rol ve lo suyo</h3><span class="org5__ex">Ejemplo</span></div>
+        <ul class="org5__roles">
+          <li><span class="org5__av">G</span><div><b>Gerencia</b><small>Todo el negocio</small></div><span class="org5__lvl org5__lvl--full">Acceso completo</span></li>
+          <li><span class="org5__av">E</span><div><b>Equipo de sala</b><small>Su turno y sus tareas</small></div><span class="org5__lvl">Acceso limitado</span></li>
+          <li><span class="org5__av">L</span><div><b>Cada local</b><small>Sus propios datos</small></div><span class="org5__lvl">Datos separados</span></li>
+        </ul>
+      </div>
+      <div class="org5__card reveal">
+        <div class="org5__cardhead"><h3><svg class="ic" aria-hidden="true"><use href="#i-sliders"/></svg>Del caos al control</h3></div>
+        <ol class="org5__flow">
+          <li><span>01</span><b>Centraliza</b><small>Todo tu local en un sitio.</small></li>
+          <li><span>02</span><b>Organiza</b><small>Equipo, stock y finanzas.</small></li>
+          <li><span>03</span><b>Controla</b><small>Decide con datos reales.</small></li>
+        </ol>
+        <p class="org5__result"><svg class="ic" aria-hidden="true"><use href="#i-check-circle"/></svg><span><b>El resultado:</b> menos tareas sueltas y más control cada noche.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section tone-light flow3 flow6" id="proyecto" aria-labelledby="mvp-title">
+  <div class="container">
+    <div class="section-head section-head--center reveal">
+      <p class="eyebrow">El proyecto</p>
+      <h2 class="h2" id="mvp-title">Un MVP listo para crecer.</h2>
+      <p class="lead">El producto ya funciona. Ahora buscamos socios para escalarlo.</p>
+    </div>
+    <div class="flow3__track" aria-hidden="true"><span>1</span><i></i><span>2</span><i></i><span>3</span></div>
+    <ol class="flow3__steps">
+      <li class="flow3__step reveal">
+        <div class="flow3__top"><span class="flow3__icon" aria-hidden="true"><svg class="ic"><use href="#i-check-circle"/></svg></span><span class="flow3__n">Hoy</span></div>
+        <h3>MVP en marcha</h3>
+        <p>Web y móvil con las seis áreas.</p>
+        <p class="flow3__label">Qué significa</p>
+        <ul class="flow3__bens"><li><span class="flow3__bi" aria-hidden="true"><svg class="ic"><use href="#i-desktop"/></svg></span><div><b>Web para dirigir</b><span>Todo el negocio, de un vistazo.</span></div></li><li><span class="flow3__bi" aria-hidden="true"><svg class="ic"><use href="#i-device-mobile"/></svg></span><div><b>Móvil para el equipo</b><span>Turnos y fichajes en el bolsillo.</span></div></li></ul>
+      </li>
+      <li class="flow3__step reveal">
+        <div class="flow3__top"><span class="flow3__icon" aria-hidden="true"><svg class="ic"><use href="#i-chart-line-up"/></svg></span><span class="flow3__n">Siguiente</span></div>
+        <h3>Crecer</h3>
+        <p>Llevar Nocturnos a más negocios de noche.</p>
+        <p class="flow3__label">Qué significa</p>
+        <ul class="flow3__bens"><li><span class="flow3__bi" aria-hidden="true"><svg class="ic"><use href="#i-buildings"/></svg></span><div><b>Más locales</b><span>Bares, discotecas y grupos.</span></div></li><li><span class="flow3__bi" aria-hidden="true"><svg class="ic"><use href="#i-sliders"/></svg></span><div><b>Mejor producto</b><span>Mejoras con cada negocio.</span></div></li></ul>
+      </li>
+      <li class="flow3__step reveal">
+        <div class="flow3__top"><span class="flow3__icon" aria-hidden="true"><svg class="ic"><use href="#i-users-three"/></svg></span><span class="flow3__n">Buscamos</span></div>
+        <h3>Inversores</h3>
+        <p>Personas que quieran sumarse al proyecto.</p>
+        <p class="flow3__label">Qué significa</p>
+        <ul class="flow3__bens"><li><span class="flow3__bi" aria-hidden="true"><svg class="ic"><use href="#i-coins"/></svg></span><div><b>Capital para crecer</b><span>Para acelerar el siguiente paso.</span></div></li><li><span class="flow3__bi" aria-hidden="true"><svg class="ic"><use href="#i-users-three"/></svg></span><div><b>Socios que sumen</b><span>Experiencia y contactos del sector.</span></div></li></ul>
+      </li>
+    </ol>
+    <p class="flow3__result reveal"><svg class="ic" aria-hidden="true"><use href="#i-check-circle"/></svg><b>¿Te interesa?</b> Reserva una reunión y hablamos.</p>
+  </div>
+</section>
+
+<section class="section dark final inv5__final" id="contacto" aria-labelledby="final-title">
+  <img class="skyline skyline--final" src="skyline.png" alt="" width="1366" height="148" loading="lazy">
+  <div class="container final__grid">
+    <div class="final__copy final3 reveal">
+      <p class="eyebrow final3__pill"><span class="final3__dot" aria-hidden="true"></span>Inversores</p>
+      <h2 class="h2" id="final-title">¿Te sumas al proyecto?</h2>
+      <p class="lead">Reserva una reunión y te lo contamos todo.</p>
+      <ol class="final3__steps inv5__offer">
+        <li><span class="final3__n"><svg class="ic" aria-hidden="true"><use href="#i-desktop"/></svg></span><div><b>Demo del producto</b><span>La plataforma web y móvil, en vivo.</span></div></li>
+        <li><span class="final3__n"><svg class="ic" aria-hidden="true"><use href="#i-files"/></svg></span><div><b>Dossier para inversores</b><span>El proyecto, por escrito.</span></div></li>
+        <li><span class="final3__n"><svg class="ic" aria-hidden="true"><use href="#i-users-three"/></svg></span><div><b>Reunión con el equipo</b><span>Preguntas directas, respuestas claras.</span></div></li>
+      </ol>
+      <p class="final3__login">¿Quieres verla antes? <a href="https://nocturnos.itsquery.com" rel="noopener">Ver la plataforma <svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></a></p>
+    </div>
+
+    <!-- Contacto de inversores: sin backend ni email real todavía. Conectar data-endpoint cuando exista. -->
+    <form class="form reveal" id="inv-form" data-endpoint="" novalidate aria-labelledby="inv-form-title">
+      <div class="form__head"><span class="form__icon" aria-hidden="true"><svg class="ic"><use href="#i-chat-circle"/></svg></span><div><h3 id="inv-form-title">Reserva una reunión</h3><p class="form__sub">Te escribimos para organizarla.</p></div></div>
+      <div class="form__row">
+        <div class="field"><label for="i-name">Nombre</label><input id="i-name" name="nombre" type="text" autocomplete="name" required minlength="2"></div>
+        <div class="field"><label for="i-org">Fondo o empresa</label><input id="i-org" name="organizacion" type="text" autocomplete="organization" required minlength="2"></div>
+      </div>
+      <div class="form__row">
+        <div class="field"><label for="i-email">Email</label><input id="i-email" name="email" type="email" autocomplete="email" inputmode="email" required></div>
+        <div class="field"><label for="i-phone">Teléfono <span class="opt">(opcional)</span></label><input id="i-phone" name="telefono" type="tel" autocomplete="tel" inputmode="tel"></div>
+      </div>
+      <div class="field">
+        <label for="i-topic">¿Qué te interesa?</label>
+        <select id="i-topic" name="interes" required>
+          <option value="">Selecciona una opción</option>
+          <option>Demo del producto</option>
+          <option>Dossier para inversores</option>
+          <option>Reunión con el equipo</option>
+        </select>
+      </div>
+      <div class="field"><label for="i-msg">Mensaje <span class="opt">(opcional)</span></label><textarea id="i-msg" name="mensaje" rows="3" maxlength="800"></textarea></div>
+      <label class="consent"><input id="i-consent" name="consentimiento" type="checkbox" required><span>Acepto que Nocturnos use estos datos para contactarme, según la <a href="#legal-privacidad">política de privacidad</a>.</span></label>
+      <button class="btn btn--primary" type="submit">Reservar reunión <svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+      <p class="form__note"><svg class="ic" aria-hidden="true"><use href="#i-lock-key"/></svg>Tus datos solo se usan para contactarte.</p>
+      <p class="form__status" id="inv-status" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<!-- 11 · FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__about">
+        <a href="#top" class="logo" aria-label="Nocturnos, volver arriba"><img src="logo-nocturnos.png" alt="" width="190" height="12"></a>
+        <p>Gestión inteligente para hostelería y ocio nocturno. Run the night. Know your business.</p>
+      </div>
+      <nav aria-label="Navegación del pie">
+        <h4>Inversores</h4>
+        <ul>
+          <li><a href="#proyecto">Proyecto</a></li>
+          <li><a href="#plataforma">Utilidades</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="#contacto">Solicitar reunión</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Plataforma</h4>
+        <ul>
+          <li><a href="https://nocturnos.itsquery.com" rel="noopener">Acceder</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer__credits">Foto de <a href="https://www.pexels.com/photo/barmen-posing-by-bar-counter-15814326/" target="_blank" rel="noopener">Andrea Mosti</a> en <a href="https://www.pexels.com" target="_blank" rel="noopener">Pexels</a> (licencia Pexels). Imagen de stock: no es un cliente ni un local de Nocturnos.</p>
+    <div class="footer__bottom">
+      <p>© <span id="year">2026</span> Nocturnos. Todos los derechos reservados.</p>
+      <ul class="footer__legal">
+        <li><a href="#" data-pending="aviso-legal">Aviso legal</a></li>
+        <li><a href="#" data-pending="privacidad">Privacidad</a></li>
+        <li><a href="#" data-pending="cookies">Cookies</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<div class="mbar" id="mbar" aria-hidden="true">
+  <a class="btn btn--primary" href="#contacto" tabindex="-1">Hablar con el equipo</a>
+  <a class="btn btn--ghost" href="https://nocturnos.itsquery.com" rel="noopener" tabindex="-1">Acceder</a>
+</div>
+
+<script src="main.js" defer></script>
+<script src="v3.js" defer></script>
+<script src="v4.js" defer></script>
+<script src="v6.js" defer></script>
+</body>
+</html>

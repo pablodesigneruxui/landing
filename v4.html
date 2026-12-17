@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="es" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Nocturnos · Gestión inteligente para hostelería y ocio nocturno (v4)</title>
+  <meta name="claude:search" content="Cuarta versión, con estructura de producto en pestañas y galería filtrable, adaptable a escritorio, tableta y móvil, de la landing comercial de una plataforma SaaS de gestión para ocio nocturno y hostelería. El visitante recorre secciones de producto con paneles ilustrativos y solicita una demo en un formulario emergente. Fondo nocturno con estrellas y skyline, azul de marca y secciones claras y oscuras alternas.">
+  <meta name="description" content="Nocturnos conecta personas, operaciones y finanzas en una única plataforma web y móvil para gestionar tu establecimiento con más control y menos complejidad. Solicita una demo.">
+  <meta name="theme-color" content="#080A10">
+  <link rel="canonical" href="https://www.nocturnos.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="Nocturnos · Run the night. Know your business.">
+  <meta property="og:description" content="Una plataforma para tener todo tu negocio bajo control. Personas, operaciones y finanzas conectadas para hostelería y ocio nocturno.">
+  <meta property="og:url" content="https://www.nocturnos.com/">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23287EE6'/%3E%3Ccircle cx='15' cy='17' r='7.5' fill='white'/%3E%3Ccircle cx='19.5' cy='13' r='6.5' fill='%23287EE6'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="v2.css">
+  <link rel="stylesheet" href="v3.css">
+  <link rel="stylesheet" href="v4.css">
+  <script>document.documentElement.classList.remove('no-js');</script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"SoftwareApplication","name":"Nocturnos","applicationCategory":"BusinessApplication","operatingSystem":"Web, iOS, Android","description":"Plataforma de gestión para negocios de ocio nocturno y hostelería que conecta personas, operaciones y finanzas.","url":"https://www.nocturnos.com/"}
+  </script>
+</head>
+<body class="v2 v3 v4">
+<!-- Iconos: Phosphor Icons, peso regular (licencia MIT), regla de iconos del proyecto -->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+<symbol id="i-arrow-right" viewBox="0 0 256 256"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></symbol>
+<symbol id="i-arrows-clockwise" viewBox="0 0 256 256"><path d="M224,48V96a8,8,0,0,1-8,8H168a8,8,0,0,1,0-16h28.69L182.06,73.37a79.56,79.56,0,0,0-56.13-23.43h-.45A79.52,79.52,0,0,0,69.59,72.71,8,8,0,0,1,58.41,61.27a96,96,0,0,1,135,.79L208,76.69V48a8,8,0,0,1,16,0ZM186.41,183.29a80,80,0,0,1-112.47-.66L59.31,168H88a8,8,0,0,0,0-16H40a8,8,0,0,0-8,8v48a8,8,0,0,0,16,0V179.31l14.63,14.63A95.43,95.43,0,0,0,130,222.06h.53a95.36,95.36,0,0,0,67.07-27.33,8,8,0,0,0-11.18-11.44Z"/></symbol>
+<symbol id="i-bell" viewBox="0 0 256 256"><path d="M221.8,175.94C216.25,166.38,208,139.33,208,104a80,80,0,1,0-160,0c0,35.34-8.26,62.38-13.81,71.94A16,16,0,0,0,48,200H88.81a40,40,0,0,0,78.38,0H208a16,16,0,0,0,13.8-24.06ZM128,216a24,24,0,0,1-22.62-16h45.24A24,24,0,0,1,128,216ZM48,184c7.7-13.24,16-43.92,16-80a64,64,0,1,1,128,0c0,36.05,8.28,66.73,16,80Z"/></symbol>
+<symbol id="i-buildings" viewBox="0 0 256 256"><path d="M240,208H224V96a16,16,0,0,0-16-16H144V32a16,16,0,0,0-24.88-13.32L39.12,72A16,16,0,0,0,32,85.34V208H16a8,8,0,0,0,0,16H240a8,8,0,0,0,0-16ZM208,96V208H144V96ZM48,85.34,128,32V208H48ZM112,112v16a8,8,0,0,1-16,0V112a8,8,0,1,1,16,0Zm-32,0v16a8,8,0,0,1-16,0V112a8,8,0,1,1,16,0Zm0,56v16a8,8,0,0,1-16,0V168a8,8,0,0,1,16,0Zm32,0v16a8,8,0,0,1-16,0V168a8,8,0,0,1,16,0Z"/></symbol>
+<symbol id="i-caret-down" viewBox="0 0 256 256"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></symbol>
+<symbol id="i-cash-register" viewBox="0 0 256 256"><path d="M239.76,158.06,217.28,68.12A16,16,0,0,0,201.75,56H136V40a16,16,0,0,0-16-16H80A16,16,0,0,0,64,40V56H54.25A16,16,0,0,0,38.72,68.12L16.24,158.06A7.93,7.93,0,0,0,16,160v32a16,16,0,0,0,16,16H224a16,16,0,0,0,16-16V160A7.93,7.93,0,0,0,239.76,158.06ZM80,40h40V56H80ZM54.25,72h147.5l20,80H34.25ZM32,192V168H224v24ZM64,96a8,8,0,0,1,8-8H88a8,8,0,0,1,0,16H72A8,8,0,0,1,64,96Zm48,0a8,8,0,0,1,8-8h16a8,8,0,0,1,0,16H120A8,8,0,0,1,112,96Zm48,0a8,8,0,0,1,8-8h16a8,8,0,0,1,0,16H168A8,8,0,0,1,160,96ZM64,128a8,8,0,0,1,8-8H88a8,8,0,0,1,0,16H72A8,8,0,0,1,64,128Zm48,0a8,8,0,0,1,8-8h16a8,8,0,0,1,0,16H120A8,8,0,0,1,112,128Zm48,0a8,8,0,0,1,8-8h16a8,8,0,0,1,0,16H168A8,8,0,0,1,160,128Z"/></symbol>
+<symbol id="i-chart-line-up" viewBox="0 0 256 256"><path d="M232,208a8,8,0,0,1-8,8H32a8,8,0,0,1-8-8V48a8,8,0,0,1,16,0V156.69l50.34-50.35a8,8,0,0,1,11.32,0L128,132.69,180.69,80H160a8,8,0,0,1,0-16h40a8,8,0,0,1,8,8v40a8,8,0,0,1-16,0V91.31l-58.34,58.35a8,8,0,0,1-11.32,0L96,123.31l-56,56V200H224A8,8,0,0,1,232,208Z"/></symbol>
+<symbol id="i-chat-circle" viewBox="0 0 256 256"><path d="M128,24A104,104,0,0,0,36.18,176.88L24.83,210.93a16,16,0,0,0,20.24,20.24l34.05-11.35A104,104,0,1,0,128,24Zm0,192a87.87,87.87,0,0,1-44.06-11.81,8,8,0,0,0-6.54-.67L40,216,52.47,178.6a8,8,0,0,0-.66-6.54A88,88,0,1,1,128,216Z"/></symbol>
+<symbol id="i-check" viewBox="0 0 256 256"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></symbol>
+<symbol id="i-check-circle" viewBox="0 0 256 256"><path d="M173.66,98.34a8,8,0,0,1,0,11.32l-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35A8,8,0,0,1,173.66,98.34ZM232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"/></symbol>
+<symbol id="i-clock" viewBox="0 0 256 256"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm64-88a8,8,0,0,1-8,8H128a8,8,0,0,1-8-8V72a8,8,0,0,1,16,0v48h48A8,8,0,0,1,192,128Z"/></symbol>
+<symbol id="i-coins" viewBox="0 0 256 256"><path d="M184,89.57V84c0-25.08-37.83-44-88-44S8,58.92,8,84v40c0,20.89,26.25,37.49,64,42.46V172c0,25.08,37.83,44,88,44s88-18.92,88-44V132C248,111.3,222.58,94.68,184,89.57ZM232,132c0,13.22-30.79,28-72,28-3.73,0-7.43-.13-11.08-.37C170.49,151.77,184,139,184,124V105.74C213.87,110.19,232,122.27,232,132ZM72,150.25V126.46A183.74,183.74,0,0,0,96,128a183.74,183.74,0,0,0,24-1.54v23.79A163,163,0,0,1,96,152,163,163,0,0,1,72,150.25Zm96-40.32V124c0,8.39-12.41,17.4-32,22.87V123.5C148.91,120.37,159.84,115.71,168,109.93ZM96,56c41.21,0,72,14.78,72,28s-30.79,28-72,28S24,97.22,24,84,54.79,56,96,56ZM24,124V109.93c8.16,5.78,19.09,10.44,32,13.57v23.37C36.41,141.4,24,132.39,24,124Zm64,48v-4.17c2.63.1,5.29.17,8,.17,3.88,0,7.67-.13,11.39-.35A121.92,121.92,0,0,0,120,171.41v23.46C100.41,189.4,88,180.39,88,172Zm48,26.25V174.4a179.48,179.48,0,0,0,24,1.6,183.74,183.74,0,0,0,24-1.54v23.79a165.45,165.45,0,0,1-48,0Zm64-3.38V171.5c12.91-3.13,23.84-7.79,32-13.57V172C232,180.39,219.59,189.4,200,194.87Z"/></symbol>
+<symbol id="i-desktop" viewBox="0 0 256 256"><path d="M208,40H48A24,24,0,0,0,24,64V176a24,24,0,0,0,24,24h72v16H96a8,8,0,0,0,0,16h64a8,8,0,0,0,0-16H136V200h72a24,24,0,0,0,24-24V64A24,24,0,0,0,208,40ZM48,56H208a8,8,0,0,1,8,8v80H40V64A8,8,0,0,1,48,56ZM208,184H48a8,8,0,0,1-8-8V160H216v16A8,8,0,0,1,208,184Z"/></symbol>
+<symbol id="i-device-mobile" viewBox="0 0 256 256"><path d="M176,16H80A24,24,0,0,0,56,40V216a24,24,0,0,0,24,24h96a24,24,0,0,0,24-24V40A24,24,0,0,0,176,16ZM72,64H184V192H72Zm8-32h96a8,8,0,0,1,8,8v8H72V40A8,8,0,0,1,80,32Zm96,192H80a8,8,0,0,1-8-8v-8H184v8A8,8,0,0,1,176,224Z"/></symbol>
+<symbol id="i-files" viewBox="0 0 256 256"><path d="M213.66,66.34l-40-40A8,8,0,0,0,168,24H88A16,16,0,0,0,72,40V56H56A16,16,0,0,0,40,72V216a16,16,0,0,0,16,16H168a16,16,0,0,0,16-16V200h16a16,16,0,0,0,16-16V72A8,8,0,0,0,213.66,66.34ZM168,216H56V72h76.69L168,107.31v84.53c0,.06,0,.11,0,.16s0,.1,0,.16V216Zm32-32H184V104a8,8,0,0,0-2.34-5.66l-40-40A8,8,0,0,0,136,56H88V40h76.69L200,75.31Zm-56-32a8,8,0,0,1-8,8H88a8,8,0,0,1,0-16h48A8,8,0,0,1,144,152Zm0,32a8,8,0,0,1-8,8H88a8,8,0,0,1,0-16h48A8,8,0,0,1,144,184Z"/></symbol>
+<symbol id="i-fingerprint" viewBox="0 0 256 256"><path d="M72,128a134.63,134.63,0,0,1-14.16,60.47,8,8,0,1,1-14.32-7.12A118.8,118.8,0,0,0,56,128,71.73,71.73,0,0,1,83,71.8,8,8,0,1,1,93,84.29,55.76,55.76,0,0,0,72,128Zm56-8a8,8,0,0,0-8,8,184.12,184.12,0,0,1-23,89.1,8,8,0,0,0,14,7.76A200.19,200.19,0,0,0,136,128,8,8,0,0,0,128,120Zm0-32a40,40,0,0,0-40,40,8,8,0,0,0,16,0,24,24,0,0,1,48,0,214.09,214.09,0,0,1-20.51,92A8,8,0,1,0,146,226.83,230,230,0,0,0,168,128,40,40,0,0,0,128,88Zm0-64A104.11,104.11,0,0,0,24,128a87.76,87.76,0,0,1-5,29.33,8,8,0,0,0,15.09,5.33A103.9,103.9,0,0,0,40,128a88,88,0,0,1,176,0,282.24,282.24,0,0,1-5.29,54.45,8,8,0,0,0,6.3,9.4,8.22,8.22,0,0,0,1.55.15,8,8,0,0,0,7.84-6.45A298.37,298.37,0,0,0,232,128,104.12,104.12,0,0,0,128,24ZM94.4,152.17A8,8,0,0,0,85,158.42a151,151,0,0,1-17.21,45.44,8,8,0,0,0,13.86,8,166.67,166.67,0,0,0,19-50.25A8,8,0,0,0,94.4,152.17ZM128,56a72.85,72.85,0,0,0-9,.56,8,8,0,0,0,2,15.87A56.08,56.08,0,0,1,184,128a252.12,252.12,0,0,1-1.92,31A8,8,0,0,0,189,168a8.39,8.39,0,0,0,1,.06,8,8,0,0,0,7.92-7,266.48,266.48,0,0,0,2-33A72.08,72.08,0,0,0,128,56Zm57.93,128.25a8,8,0,0,0-9.75,5.75c-1.46,5.69-3.15,11.4-5,17a8,8,0,0,0,5,10.13,7.88,7.88,0,0,0,2.55.42,8,8,0,0,0,7.58-5.46c2-5.92,3.79-12,5.35-18.05A8,8,0,0,0,185.94,184.26Z"/></symbol>
+<symbol id="i-fork-knife" viewBox="0 0 256 256"><path d="M72,88V40a8,8,0,0,1,16,0V88a8,8,0,0,1-16,0ZM216,40V224a8,8,0,0,1-16,0V176H152a8,8,0,0,1-8-8,268.75,268.75,0,0,1,7.22-56.88c9.78-40.49,28.32-67.63,53.63-78.47A8,8,0,0,1,216,40ZM200,53.9c-32.17,24.57-38.47,84.42-39.7,106.1H200ZM119.89,38.69a8,8,0,1,0-15.78,2.63L112,88.63a32,32,0,0,1-64,0l7.88-47.31a8,8,0,1,0-15.78-2.63l-8,48A8.17,8.17,0,0,0,32,88a48.07,48.07,0,0,0,40,47.32V224a8,8,0,0,0,16,0V135.32A48.07,48.07,0,0,0,128,88a8.17,8.17,0,0,0-.11-1.31Z"/></symbol>
+<symbol id="i-globe" viewBox="0 0 256 256"><path d="M128,24h0A104,104,0,1,0,232,128,104.12,104.12,0,0,0,128,24Zm88,104a87.61,87.61,0,0,1-3.33,24H174.16a157.44,157.44,0,0,0,0-48h38.51A87.61,87.61,0,0,1,216,128ZM102,168H154a115.11,115.11,0,0,1-26,45A115.27,115.27,0,0,1,102,168Zm-3.9-16a140.84,140.84,0,0,1,0-48h59.88a140.84,140.84,0,0,1,0,48ZM40,128a87.61,87.61,0,0,1,3.33-24H81.84a157.44,157.44,0,0,0,0,48H43.33A87.61,87.61,0,0,1,40,128ZM154,88H102a115.11,115.11,0,0,1,26-45A115.27,115.27,0,0,1,154,88Zm52.33,0H170.71a135.28,135.28,0,0,0-22.3-45.6A88.29,88.29,0,0,1,206.37,88ZM107.59,42.4A135.28,135.28,0,0,0,85.29,88H49.63A88.29,88.29,0,0,1,107.59,42.4ZM49.63,168H85.29a135.28,135.28,0,0,0,22.3,45.6A88.29,88.29,0,0,1,49.63,168Zm98.78,45.6a135.28,135.28,0,0,0,22.3-45.6h35.66A88.29,88.29,0,0,1,148.41,213.6Z"/></symbol>
+
+
+<symbol id="i-list" viewBox="0 0 256 256"><path d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128ZM40,72H216a8,8,0,0,0,0-16H40a8,8,0,0,0,0,16ZM216,184H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Z"/></symbol>
+<symbol id="i-lock-key" viewBox="0 0 256 256"><path d="M128,112a28,28,0,0,0-8,54.83V184a8,8,0,0,0,16,0V166.83A28,28,0,0,0,128,112Zm0,40a12,12,0,1,1,12-12A12,12,0,0,1,128,152Zm80-72H176V56a48,48,0,0,0-96,0V80H48A16,16,0,0,0,32,96V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V96A16,16,0,0,0,208,80ZM96,56a32,32,0,0,1,64,0V80H96ZM208,208H48V96H208V208Z"/></symbol>
+<symbol id="i-martini" viewBox="0 0 256 256"><path d="M237.66,45.66A8,8,0,0,0,232,32H24a8,8,0,0,0-5.66,13.66L120,147.31V208H88a8,8,0,0,0,0,16h80a8,8,0,0,0,0-16H136V147.31ZM43.31,48H212.69l-16,16H59.31ZM128,132.69,75.31,80H180.69Z"/></symbol>
+<symbol id="i-music-notes" viewBox="0 0 256 256"><path d="M212.92,17.69a8,8,0,0,0-6.86-1.45l-128,32A8,8,0,0,0,72,56V166.08A36,36,0,1,0,88,196V110.25l112-28v51.83A36,36,0,1,0,216,164V24A8,8,0,0,0,212.92,17.69ZM52,216a20,20,0,1,1,20-20A20,20,0,0,1,52,216ZM88,93.75V62.25l112-28v31.5ZM180,184a20,20,0,1,1,20-20A20,20,0,0,1,180,184Z"/></symbol>
+<symbol id="i-package" viewBox="0 0 256 256"><path d="M223.68,66.15,135.68,18a15.88,15.88,0,0,0-15.36,0l-88,48.17a16,16,0,0,0-8.32,14v95.64a16,16,0,0,0,8.32,14l88,48.17a15.88,15.88,0,0,0,15.36,0l88-48.17a16,16,0,0,0,8.32-14V80.18A16,16,0,0,0,223.68,66.15ZM128,32l80.34,44-29.77,16.3-80.35-44ZM128,120,47.66,76l33.9-18.56,80.34,44ZM40,90l80,43.78v85.79L40,175.82Zm176,85.78h0l-80,43.79V133.82l32-17.51V152a8,8,0,0,0,16,0V107.55L216,90v85.77Z"/></symbol>
+<symbol id="i-receipt" viewBox="0 0 256 256"><path d="M72,104a8,8,0,0,1,8-8h96a8,8,0,0,1,0,16H80A8,8,0,0,1,72,104Zm8,40h96a8,8,0,0,0,0-16H80a8,8,0,0,0,0,16ZM232,56V208a8,8,0,0,1-11.58,7.15L192,200.94l-28.42,14.21a8,8,0,0,1-7.16,0L128,200.94,99.58,215.15a8,8,0,0,1-7.16,0L64,200.94,35.58,215.15A8,8,0,0,1,24,208V56A16,16,0,0,1,40,40H216A16,16,0,0,1,232,56Zm-16,0H40V195.06l20.42-10.22a8,8,0,0,1,7.16,0L96,199.06l28.42-14.22a8,8,0,0,1,7.16,0L160,199.06l28.42-14.22a8,8,0,0,1,7.16,0L216,195.06Z"/></symbol>
+<symbol id="i-sliders" viewBox="0 0 256 256"><path d="M64,105V40a8,8,0,0,0-16,0v65a32,32,0,0,0,0,62v49a8,8,0,0,0,16,0V167a32,32,0,0,0,0-62Zm-8,47a16,16,0,1,1,16-16A16,16,0,0,1,56,152Zm80-95V40a8,8,0,0,0-16,0V57a32,32,0,0,0,0,62v97a8,8,0,0,0,16,0V119a32,32,0,0,0,0-62Zm-8,47a16,16,0,1,1,16-16A16,16,0,0,1,128,104Zm104,64a32.06,32.06,0,0,0-24-31V40a8,8,0,0,0-16,0v97a32,32,0,0,0,0,62v17a8,8,0,0,0,16,0V199A32.06,32.06,0,0,0,232,168Zm-32,16a16,16,0,1,1,16-16A16,16,0,0,1,200,184Z"/></symbol>
+<symbol id="i-squares-four" viewBox="0 0 256 256"><path d="M104,40H56A16,16,0,0,0,40,56v48a16,16,0,0,0,16,16h48a16,16,0,0,0,16-16V56A16,16,0,0,0,104,40Zm0,64H56V56h48v48Zm96-64H152a16,16,0,0,0-16,16v48a16,16,0,0,0,16,16h48a16,16,0,0,0,16-16V56A16,16,0,0,0,200,40Zm0,64H152V56h48v48Zm-96,32H56a16,16,0,0,0-16,16v48a16,16,0,0,0,16,16h48a16,16,0,0,0,16-16V152A16,16,0,0,0,104,136Zm0,64H56V152h48v48Zm96-64H152a16,16,0,0,0-16,16v48a16,16,0,0,0,16,16h48a16,16,0,0,0,16-16V152A16,16,0,0,0,200,136Zm0,64H152V152h48v48Z"/></symbol>
+<symbol id="i-stack" viewBox="0 0 256 256"><path d="M230.91,172A8,8,0,0,1,228,182.91l-96,56a8,8,0,0,1-8.06,0l-96-56A8,8,0,0,1,36,169.09l92,53.65,92-53.65A8,8,0,0,1,230.91,172ZM220,121.09l-92,53.65L36,121.09A8,8,0,0,0,28,134.91l96,56a8,8,0,0,0,8.06,0l96-56A8,8,0,1,0,220,121.09ZM24,80a8,8,0,0,1,4-6.91l96-56a8,8,0,0,1,8.06,0l96,56a8,8,0,0,1,0,13.82l-96,56a8,8,0,0,1-8.06,0l-96-56A8,8,0,0,1,24,80Zm23.88,0L128,126.74,208.12,80,128,33.26Z"/></symbol>
+<symbol id="i-table" viewBox="0 0 256 256"><path d="M224,48H32a8,8,0,0,0-8,8V192a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A8,8,0,0,0,224,48ZM40,112H80v32H40Zm56,0H216v32H96ZM216,64V96H40V64ZM40,160H80v32H40Zm176,32H96V160H216v32Z"/></symbol>
+<symbol id="i-truck" viewBox="0 0 256 256"><path d="M255.42,117l-14-35A15.93,15.93,0,0,0,226.58,72H192V64a8,8,0,0,0-8-8H32A16,16,0,0,0,16,72V184a16,16,0,0,0,16,16H49a32,32,0,0,0,62,0h50a32,32,0,0,0,62,0h17a16,16,0,0,0,16-16V120A7.94,7.94,0,0,0,255.42,117ZM192,88h34.58l9.6,24H192ZM32,72H176v64H32ZM80,208a16,16,0,1,1,16-16A16,16,0,0,1,80,208Zm81-24H111a32,32,0,0,0-62,0H32V152H176v12.31A32.11,32.11,0,0,0,161,184Zm31,24a16,16,0,1,1,16-16A16,16,0,0,1,192,208Zm48-24H223a32.06,32.06,0,0,0-31-24V128h48Z"/></symbol>
+<symbol id="i-users-three" viewBox="0 0 256 256"><path d="M244.8,150.4a8,8,0,0,1-11.2-1.6A51.6,51.6,0,0,0,192,128a8,8,0,0,1-7.37-4.89,8,8,0,0,1,0-6.22A8,8,0,0,1,192,112a24,24,0,1,0-23.24-30,8,8,0,1,1-15.5-4A40,40,0,1,1,219,117.51a67.94,67.94,0,0,1,27.43,21.68A8,8,0,0,1,244.8,150.4ZM190.92,212a8,8,0,1,1-13.84,8,57,57,0,0,0-98.16,0,8,8,0,1,1-13.84-8,72.06,72.06,0,0,1,33.74-29.92,48,48,0,1,1,58.36,0A72.06,72.06,0,0,1,190.92,212ZM128,176a32,32,0,1,0-32-32A32,32,0,0,0,128,176ZM72,120a8,8,0,0,0-8-8A24,24,0,1,1,87.24,82a8,8,0,1,0,15.5-4A40,40,0,1,0,37,117.51,67.94,67.94,0,0,0,9.6,139.19a8,8,0,1,0,12.8,9.61A51.6,51.6,0,0,1,64,128,8,8,0,0,0,72,120Z"/></symbol>
+<symbol id="i-wallet" viewBox="0 0 256 256"><path d="M216,64H56a8,8,0,0,1,0-16H192a8,8,0,0,0,0-16H56A24,24,0,0,0,32,56V184a24,24,0,0,0,24,24H216a16,16,0,0,0,16-16V80A16,16,0,0,0,216,64Zm0,128H56a8,8,0,0,1-8-8V78.63A23.84,23.84,0,0,0,56,80H216Zm-48-60a12,12,0,1,1,12,12A12,12,0,0,1,168,132Z"/></symbol>
+<symbol id="i-warning" viewBox="0 0 256 256"><path d="M236.8,188.09,149.35,36.22h0a24.76,24.76,0,0,0-42.7,0L19.2,188.09a23.51,23.51,0,0,0,0,23.72A24.35,24.35,0,0,0,40.55,224h174.9a24.35,24.35,0,0,0,21.33-12.19A23.51,23.51,0,0,0,236.8,188.09ZM222.93,203.8a8.5,8.5,0,0,1-7.48,4.2H40.55a8.5,8.5,0,0,1-7.48-4.2,7.59,7.59,0,0,1,0-7.72L120.52,44.21a8.75,8.75,0,0,1,15,0l87.45,151.87A7.59,7.59,0,0,1,222.93,203.8ZM120,144V104a8,8,0,0,1,16,0v40a8,8,0,0,1-16,0Zm20,36a12,12,0,1,1-12-12A12,12,0,0,1,140,180Z"/></symbol>
+<symbol id="i-x" viewBox="0 0 256 256"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"/></symbol>
+<symbol id="i-camera" viewBox="0 0 256 256"><path d="M208,56H180.28L166.65,35.56A8,8,0,0,0,160,32H96a8,8,0,0,0-6.65,3.56L75.71,56H48A24,24,0,0,0,24,80V192a24,24,0,0,0,24,24H208a24,24,0,0,0,24-24V80A24,24,0,0,0,208,56Zm8,136a8,8,0,0,1-8,8H48a8,8,0,0,1-8-8V80a8,8,0,0,1,8-8H80a8,8,0,0,0,6.66-3.56L100.28,48h55.43l13.63,20.44A8,8,0,0,0,176,72h32a8,8,0,0,1,8,8ZM128,88a44,44,0,1,0,44,44A44.05,44.05,0,0,0,128,88Zm0,72a28,28,0,1,1,28-28A28,28,0,0,1,128,160Z"/></symbol></svg>
+<a class="skip" href="#main">Saltar al contenido</a>
+
+<!-- 01 · NAVBAR -->
+<header class="nav" id="top">
+  <div class="container nav__inner">
+    <a href="#top" class="logo" aria-label="Nocturnos, ir al inicio"><img src="logo-nocturnos.png" alt="" width="190" height="12"></a>
+    <nav aria-label="Principal">
+      <ul class="nav__links">
+        <li><a href="#plataforma">Plataforma</a></li>
+        <li><a href="#funcionalidades">Funcionalidades</a></li>
+        <li><a href="#como-funciona">Cómo funciona</a></li>
+        <li><a href="#sectores">Sectores</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+    <div class="nav__actions">
+      <!-- URL de acceso al panel (confirmada por el cliente, 2026-12-16). -->
+      <a class="btn btn--ghost btn--sm" href="https://nocturnos.itsquery.com" rel="noopener">Acceder</a>
+      <a class="btn btn--primary btn--sm" href="#contacto" data-cta="nav">Solicitar demo</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-drawer" aria-label="Abrir menú">
+        <svg class="ic i-open" aria-hidden="true"><use href="#i-list"/></svg>
+        <svg class="ic i-close" aria-hidden="true"><use href="#i-x"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="nav__drawer" id="nav-drawer">
+    <div class="container">
+      <a href="#plataforma">Plataforma</a>
+      <a href="#funcionalidades">Funcionalidades</a>
+      <a href="#como-funciona">Cómo funciona</a>
+      <a href="#sectores">Sectores</a>
+      <a href="#contacto">Contacto</a>
+      <a class="btn btn--ghost" href="https://nocturnos.itsquery.com" rel="noopener">Acceder</a>
+      <a class="btn btn--primary" href="#contacto" data-cta="nav-mobile">Solicitar demo</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- 02 · HERO (V4): centrado sobre el fondo de nocturnos.com, con el producto en pestañas -->
+<div class="night">
+<canvas class="night__sky" id="night-sky" aria-hidden="true"></canvas>
+<section class="hero dark hero4" aria-labelledby="hero-title">
+  <div class="container">
+    <div class="hero__copy">
+      <p class="eyebrow hero3__pill"><span class="hero3__dot" aria-hidden="true"></span>Gestión inteligente para hostelería y ocio nocturno</p>
+      <h1 id="hero-title">Gestiona tu negocio.<br> Controla cada operación.<br> <span>Decide mejor.</span></h1>
+      <p class="lead">Equipo, stock, ventas y finanzas en una sola plataforma. Más control, menos trabajo.</p>
+      <div class="hero__ctas">
+        <a class="btn btn--primary btn--lg" href="#contacto" data-cta="hero">Contacta para saber más <svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+      </div>
+      <ul class="hero4__facts" aria-label="Cómo se usa Nocturnos">
+        <li><svg class="ic" aria-hidden="true"><use href="#i-desktop"/></svg>Web para dirigir</li>
+        <li><svg class="ic" aria-hidden="true"><use href="#i-device-mobile"/></svg>Móvil para el turno</li>
+        <li><svg class="ic" aria-hidden="true"><use href="#i-squares-four"/></svg>Seis áreas conectadas</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="show4 reveal" data-tabs>
+    <div class="show4__stage">
+      <span class="sample-tag">Vista ilustrativa · datos de ejemplo</span>
+      <div class="show4__panel" role="tabpanel" id="p-panel" aria-labelledby="t-panel">
+    <div class="app" role="img" aria-label="Ilustración del panel de Nocturnos con indicadores, gráfico de ventas, turnos del día y alertas de stock. Datos de ejemplo.">
+      <div class="app__bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">app.nocturnos · Panel</span></div>
+      <div class="app__side" aria-hidden="true">
+        <span class="logo"><img src="logo-nocturnos.png" alt="" width="120" height="8"></span>
+        <span class="app__nav is-on"><svg class="ic"><use href="#i-squares-four"/></svg>Panel</span>
+        <small>Gestión</small>
+        <span class="app__nav"><svg class="ic"><use href="#i-buildings"/></svg>Administración</span>
+        <span class="app__nav"><svg class="ic"><use href="#i-users-three"/></svg>Equipo y turnos</span>
+        <span class="app__nav"><svg class="ic"><use href="#i-package"/></svg>Inventario</span>
+        <span class="app__nav"><svg class="ic"><use href="#i-cash-register"/></svg>Operaciones</span>
+        <span class="app__nav"><svg class="ic"><use href="#i-wallet"/></svg>Finanzas</span>
+        <span class="app__nav"><svg class="ic"><use href="#i-chart-line-up"/></svg>Informes</span>
+      </div>
+      <div class="app__main" aria-hidden="true">
+        <div class="app__top">
+          <div><h4>Buenas noches, Laura</h4><p>Resumen del establecimiento · Local de ejemplo</p></div>
+          <span class="chip chip--lime">● Turno en curso</span>
+        </div>
+        <div class="kpis">
+          <div class="kpi"><span>Ventas de la noche</span><strong>8.420 €</strong><em>Cierre pendiente</em></div>
+          <div class="kpi"><span>Personal en turno</span><strong>14 / 16</strong><em>2 por fichar</em></div>
+          <div class="kpi"><span>Propinas</span><strong>612 €</strong><em>Por repartir</em></div>
+          <div class="kpi"><span>Pagos pendientes</span><strong>3</strong><em>Proveedores</em></div>
+        </div>
+        <div class="panes">
+          <div class="pane">
+            <div class="pane__head">Ventas por hora <span class="chip">Hoy</span></div>
+            <svg class="chart" viewBox="0 0 400 140" preserveAspectRatio="none">
+              <defs><linearGradient id="g1" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#287EE6" stop-opacity=".28"/><stop offset="1" stop-color="#287EE6" stop-opacity="0"/></linearGradient></defs>
+              <g stroke="#E6E8F0" stroke-width="1"><line x1="0" y1="35" x2="400" y2="35"/><line x1="0" y1="70" x2="400" y2="70"/><line x1="0" y1="105" x2="400" y2="105"/></g>
+              <path d="M0,124 C40,118 60,110 90,96 C120,82 140,60 175,52 C210,44 235,26 270,22 C305,18 330,40 360,58 C380,70 392,82 400,88 L400,140 L0,140Z" fill="url(#g1)"/>
+              <path d="M0,124 C40,118 60,110 90,96 C120,82 140,60 175,52 C210,44 235,26 270,22 C305,18 330,40 360,58 C380,70 392,82 400,88" fill="none" stroke="#287EE6" stroke-width="2.5"/>
+              <path d="M0,130 C50,128 90,120 130,112 C170,104 210,92 250,90 C290,88 330,96 400,104" fill="none" stroke="#75B5FF" stroke-width="2" stroke-dasharray="5 5"/>
+              <circle cx="270" cy="22" r="5" fill="#fff" stroke="#287EE6" stroke-width="2.5"/>
+            </svg>
+          </div>
+          <div class="pane">
+            <div class="pane__head">Alertas <span class="chip chip--warn">2 nuevas</span></div>
+            <div class="rows">
+              <div class="row"><span class="dot"><svg class="ic"><use href="#i-package"/></svg></span><div class="grow"><b>Stock bajo</b><small>Revisar pedido a proveedor</small></div></div>
+              <div class="row"><span class="dot"><svg class="ic"><use href="#i-clock"/></svg></span><div class="grow"><b>Fichaje pendiente</b><small>2 personas del turno</small></div></div>
+              <div class="row"><span class="dot"><svg class="ic"><use href="#i-receipt"/></svg></span><div class="grow"><b>Cierre de caja</b><small>Al terminar el turno</small></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+      </div>
+      <div class="show4__panel" role="tabpanel" id="p-turnos" aria-labelledby="t-turnos" hidden>
+          <div class="screen" role="img" aria-label="Ilustración de la planificación semanal de turnos. Datos de ejemplo.">
+            <div class="screen__head"><h4>Turnos de la semana</h4><span class="chip">Datos de ejemplo</span></div>
+            <div class="week" aria-hidden="true">
+              <span></span><b>Mié</b><b>Jue</b><b>Vie</b><b>Sáb</b><b>Dom</b>
+              <span>Barra</span><i class="shift">22–04</i><i class="shift">22–04</i><i class="shift">22–06</i><i class="shift">22–06</i><i class="shift empty">—</i>
+              <span>Sala</span><i class="shift empty">—</i><i class="shift lime">23–04</i><i class="shift lime">23–06</i><i class="shift lime">23–06</i><i class="shift">20–02</i>
+              <span>Puerta</span><i class="shift empty">—</i><i class="shift">23–05</i><i class="shift">23–06</i><i class="shift">23–06</i><i class="shift empty">—</i>
+              <span>Cocina</span><i class="shift lime">19–01</i><i class="shift lime">19–01</i><i class="shift lime">19–02</i><i class="shift lime">19–02</i><i class="shift lime">13–17</i>
+            </div>
+          </div>
+      </div>
+      <div class="show4__panel" role="tabpanel" id="p-stock" aria-labelledby="t-stock" hidden>
+          <div class="screen" role="img" aria-label="Ilustración del listado de inventario con niveles de stock. Datos de ejemplo.">
+            <div class="screen__head"><h4>Inventario</h4><span class="chip">Datos de ejemplo</span></div>
+            <table class="table" aria-hidden="true">
+              <thead><tr><th scope="col">Producto</th><th scope="col">Stock</th><th scope="col">Estado</th></tr></thead>
+              <tbody>
+                <tr><td>Producto A</td><td><div class="bar" style="width:100px"><i style="width:80%"></i></div></td><td><span class="chip chip--lime">Correcto</span></td></tr>
+                <tr><td>Producto B</td><td><div class="bar" style="width:100px"><i style="width:18%;background:#E8833A"></i></div></td><td><span class="chip chip--warn">Bajo</span></td></tr>
+                <tr><td>Producto C</td><td><div class="bar" style="width:100px"><i style="width:56%"></i></div></td><td><span class="chip chip--lime">Correcto</span></td></tr>
+                <tr><td>Producto D</td><td><div class="bar" style="width:100px"><i style="width:34%"></i></div></td><td><span class="chip">Revisar</span></td></tr>
+              </tbody>
+            </table>
+            <a class="btn btn--primary btn--sm" style="justify-self:start" tabindex="-1" aria-hidden="true"><svg class="ic"><use href="#i-truck"/></svg>Preparar pedido</a>
+          </div>
+      </div>
+      <div class="show4__panel" role="tabpanel" id="p-cierre" aria-labelledby="t-cierre" hidden>
+          <div class="screen" role="img" aria-label="Ilustración de un cierre de caja con ventas y propinas. Datos de ejemplo.">
+            <div class="screen__head"><h4>Cierre del turno</h4><span class="chip">Datos de ejemplo</span></div>
+            <div class="close" aria-hidden="true">
+              <div class="close__item"><span>Ventas</span><strong>8.420 €</strong></div>
+              <div class="close__item"><span>Propinas</span><strong>612 €</strong></div>
+              <div class="close__item"><span>Efectivo</span><strong>2.180 €</strong></div>
+              <div class="close__item"><span>Tarjeta</span><strong>6.240 €</strong></div>
+            </div>
+            <div class="mini__line" aria-hidden="true"><span>Estado del cierre</span><span class="chip chip--lime">Cuadrado</span></div>
+          </div>
+      </div>
+      <div class="show4__panel" role="tabpanel" id="p-fin" aria-labelledby="t-fin" hidden>
+          <div class="screen" role="img" aria-label="Ilustración de la vista de finanzas con gastos, pagos y saldos pendientes. Datos de ejemplo.">
+            <div class="screen__head"><h4>Finanzas del mes</h4><span class="chip">Datos de ejemplo</span></div>
+            <div class="rows" aria-hidden="true">
+              <div class="row"><span class="dot"><svg class="ic"><use href="#i-receipt"/></svg></span><div class="grow"><b>Gasto · Suministros</b><small>Registrado</small></div><b>1.240 €</b></div>
+              <div class="row"><span class="dot"><svg class="ic"><use href="#i-truck"/></svg></span><div class="grow"><b>Pago · Proveedor</b><small>Pagado</small></div><b>3.380 €</b></div>
+              <div class="row"><span class="dot"><svg class="ic"><use href="#i-coins"/></svg></span><div class="grow"><b>Saldo pendiente</b><small>Vence esta semana</small></div><span class="chip chip--warn">Pendiente</span></div>
+            </div>
+          </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 · SECTORES en franja continua (en lugar de logos de clientes) -->
+<section class="sectors dark sectors4" id="sectores" aria-labelledby="sectores-title">
+  <img class="skyline" src="skyline.png" alt="" width="1366" height="148">
+  <div class="container">
+    <p class="sectors__label"><strong id="sectores-title">Un mercado que vive de noche.</strong> Cuatro tipos de negocio.</p>
+  </div>
+  <div class="marquee">
+    <ul class="marquee__track">
+      <li class="sector"><svg class="ic" aria-hidden="true"><use href="#i-music-notes"/></svg>Discotecas</li>
+      <li class="sector"><svg class="ic" aria-hidden="true"><use href="#i-martini"/></svg>Bares &amp; lounges</li>
+      <li class="sector"><svg class="ic" aria-hidden="true"><use href="#i-fork-knife"/></svg>Restaurantes</li>
+      <li class="sector"><svg class="ic" aria-hidden="true"><use href="#i-buildings"/></svg>Grupos de hostelería</li>
+    </ul>
+  </div>
+</section>
+</div>
+
+<!-- 04 · PROBLEMA -->
+<section class="section problem-section tone-light" aria-labelledby="problema-title">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">El problema</p>
+      <h2 class="h2" id="problema-title">Demasiadas herramientas. Demasiadas tareas. Poco control.</h2>
+      <p class="lead">Hojas, mensajes y libretas que no se hablan. Y cada cierre se vuelve un rompecabezas.</p>
+    </div>
+    <div class="vs reveal" role="group" aria-label="Comparación: herramientas desconectadas frente a Nocturnos">
+      <div class="vs__col vs__col--before">
+        <h3><svg class="ic" aria-hidden="true"><use href="#i-warning"/></svg>Hoy: herramientas desconectadas</h3>
+        <div class="scatter" aria-hidden="true">
+          <span class="tool t1"><svg class="ic" aria-hidden="true"><use href="#i-table"/></svg>Hoja de turnos</span>
+          <span class="tool t2"><svg class="ic" aria-hidden="true"><use href="#i-chat-circle"/></svg>Grupo de mensajes</span>
+          <span class="tool t3"><svg class="ic" aria-hidden="true"><use href="#i-receipt"/></svg>Cierres en papel</span>
+          <span class="tool t4"><svg class="ic" aria-hidden="true"><use href="#i-package"/></svg>Recuento de stock</span>
+          <span class="tool t5"><svg class="ic" aria-hidden="true"><use href="#i-files"/></svg>Gastos sueltos</span>
+        </div>
+        <ul class="vs__list"><li><svg class="ic" aria-hidden="true"><use href="#i-files"/></svg><div><b>Información dispersa</b><span>Cada dato vive en un sitio distinto.</span></div></li><li><svg class="ic" aria-hidden="true"><use href="#i-arrows-clockwise"/></svg><div><b>Procesos manuales</b><span>Turnos, cierres y pedidos rehechos a mano.</span></div></li><li><svg class="ic" aria-hidden="true"><use href="#i-users-three"/></svg><div><b>Equipos descoordinados</b><span>Horarios y cambios que no llegan a tiempo.</span></div></li><li><svg class="ic" aria-hidden="true"><use href="#i-package"/></svg><div><b>Stock sin control</b><span>Poca visibilidad del stock.</span></div></li><li><svg class="ic" aria-hidden="true"><use href="#i-coins"/></svg><div><b>Finanzas fragmentadas</b><span>Gastos, pagos y saldos en lugares distintos.</span></div></li><li><svg class="ic" aria-hidden="true"><use href="#i-warning"/></svg><div><b>Decisiones a ciegas</b><span>Sin una visión completa del negocio.</span></div></li></ul>
+      </div>
+      <span class="vs__arrow" aria-hidden="true"><svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></span>
+      <div class="vs__col vs__col--after">
+        <h3><svg class="ic" aria-hidden="true"><use href="#i-check-circle"/></svg>Con Nocturnos: un único lugar</h3>
+        <div class="hub" aria-hidden="true">
+          <span class="hub__core"><img src="mark-nocturnos.png" alt="" width="40" height="23"></span>
+          <div class="hub__mods"><span class="chip chip--purple">Administración</span><span class="chip chip--purple">Equipo y turnos</span><span class="chip chip--purple">Inventario y compras</span><span class="chip chip--purple">Operaciones y ventas</span><span class="chip chip--purple">Finanzas</span><span class="chip chip--purple">Informes y alertas</span></div>
+        </div>
+        <ul class="vs__list"><li><svg class="ic" aria-hidden="true"><use href="#i-squares-four"/></svg><div><b>Todo en un único lugar</b><span>Personas, operaciones y finanzas conectadas.</span></div></li><li><svg class="ic" aria-hidden="true"><use href="#i-check-circle"/></svg><div><b>Procesos en la plataforma</b><span>Turnos, fichajes, cierres y pedidos registrados.</span></div></li><li><svg class="ic" aria-hidden="true"><use href="#i-device-mobile"/></svg><div><b>Equipo en sincronía</b><span>Horarios, turnos y fichajes en el móvil.</span></div></li><li><svg class="ic" aria-hidden="true"><use href="#i-package"/></svg><div><b>Stock bajo control</b><span>Inventario, productos y pedidos a proveedores.</span></div></li><li><svg class="ic" aria-hidden="true"><use href="#i-wallet"/></svg><div><b>Visibilidad financiera</b><span>Gastos, pagos y saldos pendientes a la vista.</span></div></li><li><svg class="ic" aria-hidden="true"><use href="#i-chart-line-up"/></svg><div><b>Decisiones con contexto</b><span>Informes operativos y alertas.</span></div></li></ul>
+      </div>
+    </div>
+    <div class="cta-row reveal">
+      <a class="btn btn--primary btn--lg" href="#contacto" data-cta="problema">Quiero ver cómo funciona <svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- 05 · PLATAFORMA (V4): galería de áreas con filtros -->
+<section class="section section--gray mods4" id="plataforma" aria-labelledby="plataforma-title">
+  <div class="container">
+    <div class="section-head section-head--center reveal">
+      <p class="eyebrow">La plataforma</p>
+      <h2 class="h2" id="plataforma-title">Todo tu negocio conectado. Desde un único lugar.</h2>
+      <p class="lead">Todo tu negocio en un solo sitio. Menos tareas, más tiempo para tu local.</p>
+    </div>
+    <div class="filters" role="group" aria-label="Filtrar áreas">
+      <button type="button" class="filter" aria-pressed="true" data-filter="all">Todas</button>
+      <button type="button" class="filter" aria-pressed="false" data-filter="personas">Personas</button>
+      <button type="button" class="filter" aria-pressed="false" data-filter="operaciones">Operaciones</button>
+      <button type="button" class="filter" aria-pressed="false" data-filter="finanzas">Finanzas</button>
+    </div>
+    <ul class="modules mods4__grid" aria-label="Las seis áreas de la plataforma">
+      <li class="module reveal" data-cat="personas">
+        <span class="module__icon" aria-hidden="true"><svg class="ic"><use href="#i-buildings"/></svg></span>
+        <div class="module__name"><small>Administration</small><h3>Administración</h3></div>
+        <p>Negocios, locales y permisos.</p>
+        <p class="module__benefit"><svg class="ic" aria-hidden="true"><use href="#i-check-circle"/></svg>Cada persona ve solo lo suyo.</p>
+        <div class="mini" aria-hidden="true">
+          <div class="mini__line"><b>Local de ejemplo</b><span class="chip chip--lime">Activo</span></div>
+          <div class="mini__line"><span>Gerencia</span><span class="chip">Acceso completo</span></div>
+          <div class="mini__line"><span>Equipo de sala</span><span class="chip">Acceso limitado</span></div>
+        </div>
+      </li>
+      <li class="module reveal" data-cat="personas">
+        <span class="module__icon" aria-hidden="true"><svg class="ic"><use href="#i-users-three"/></svg></span>
+        <div class="module__name"><small>Staff &amp; Schedules</small><h3>Equipo y turnos</h3></div>
+        <p>Personal, turnos, fichajes y pagos.</p>
+        <p class="module__benefit"><svg class="ic" aria-hidden="true"><use href="#i-check-circle"/></svg>Planifica la semana y sabe quién trabaja.</p>
+        <div class="mini" aria-hidden="true">
+          <div class="mini__grid"><b>L</b><b>M</b><b>X</b><b>J</b><b>V</b><b>S</b><b>D</b><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="lime"></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i class="lime"></i><i class="lime"></i><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+          <div class="mini__line"><span>Fichajes de hoy</span><b>Registrados</b></div>
+        </div>
+      </li>
+      <li class="module reveal" data-cat="operaciones">
+        <span class="module__icon" aria-hidden="true"><svg class="ic"><use href="#i-package"/></svg></span>
+        <div class="module__name"><small>Inventory &amp; Purchasing</small><h3>Inventario y compras</h3></div>
+        <p>Stock, productos y pedidos a proveedores.</p>
+        <p class="module__benefit"><svg class="ic" aria-hidden="true"><use href="#i-check-circle"/></svg>Sabe qué tienes y qué necesitas pedir.</p>
+        <div class="mini" aria-hidden="true">
+          <div class="row"><span class="dot"><svg class="ic"><use href="#i-package"/></svg></span><div class="grow"><b>Producto A</b><div class="bar"><i style="width:78%"></i></div></div></div>
+          <div class="row"><span class="dot"><svg class="ic"><use href="#i-package"/></svg></span><div class="grow"><b>Producto B</b><div class="bar"><i style="width:22%;background:#E8833A"></i></div></div></div>
+          <div class="mini__line"><span>Pedido a proveedor</span><span class="chip chip--purple">Borrador</span></div>
+        </div>
+      </li>
+      <li class="module reveal" data-cat="operaciones">
+        <span class="module__icon" aria-hidden="true"><svg class="ic"><use href="#i-cash-register"/></svg></span>
+        <div class="module__name"><small>Operations &amp; Sales</small><h3>Operaciones y ventas</h3></div>
+        <p>Ventas, propinas y cierres de caja.</p>
+        <p class="module__benefit"><svg class="ic" aria-hidden="true"><use href="#i-check-circle"/></svg>Cada noche cerrada, cuadrada y registrada.</p>
+        <div class="mini" aria-hidden="true">
+          <div class="mini__line"><span>Ventas</span><b>Registradas</b></div>
+          <div class="mini__line"><span>Propinas</span><b>Registradas</b></div>
+          <div class="mini__line"><span>Cierre de caja</span><span class="chip chip--lime">Cerrado</span></div>
+        </div>
+      </li>
+      <li class="module reveal" data-cat="finanzas">
+        <span class="module__icon" aria-hidden="true"><svg class="ic"><use href="#i-wallet"/></svg></span>
+        <div class="module__name"><small>Finance</small><h3>Finanzas</h3></div>
+        <p>Control de gastos, pagos y saldos pendientes.</p>
+        <p class="module__benefit"><svg class="ic" aria-hidden="true"><use href="#i-check-circle"/></svg>Lo que entra, lo que sale y lo que falta por pagar.</p>
+        <div class="mini" aria-hidden="true">
+          <div class="mini__line"><span>Gastos</span><div class="bar" style="width:90px"><i style="width:64%"></i></div></div>
+          <div class="mini__line"><span>Pagos</span><div class="bar" style="width:90px"><i class="lime" style="width:82%"></i></div></div>
+          <div class="mini__line"><span>Saldos pendientes</span><span class="chip chip--warn">Revisar</span></div>
+        </div>
+      </li>
+      <li class="module reveal" data-cat="operaciones">
+        <span class="module__icon" aria-hidden="true"><svg class="ic"><use href="#i-chart-line-up"/></svg></span>
+        <div class="module__name"><small>Reporting &amp; Alerts</small><h3>Informes y alertas</h3></div>
+        <p>Informes operativos y notificaciones.</p>
+        <p class="module__benefit"><svg class="ic" aria-hidden="true"><use href="#i-check-circle"/></svg>Lo importante te llega solo.</p>
+        <div class="mini" aria-hidden="true">
+          <svg class="chart" viewBox="0 0 200 56" preserveAspectRatio="none"><path d="M0,48 L30,40 L60,44 L90,28 L120,32 L150,16 L200,10" fill="none" stroke="#287EE6" stroke-width="2.5"/></svg>
+          <div class="mini__line"><span><svg class="ic" style="width:14px;height:14px;display:inline;vertical-align:-2px;color:var(--blue)"><use href="#i-bell"/></svg> Notificación</span><span class="chip">Nueva</span></div>
+        </div>
+      </li>
+    </ul>
+    <p class="filters__status" id="filters-status" role="status" aria-live="polite"></p>
+  </div>
+</section>
+
+<!-- 06 · CÓMO FUNCIONA (V4): pasos numerados junto a una vista que cambia -->
+<section class="section dark tone-dark how4" id="como-funciona" aria-labelledby="steps-title">
+  <div class="container how4__grid">
+    <div class="how4__copy reveal">
+      <p class="eyebrow">Cómo funciona</p>
+      <h2 class="h2" id="steps-title">Tres pasos.<br> Más control.</h2>
+      <ol class="how4__steps" role="tablist" aria-label="Pasos" aria-orientation="vertical">
+        <li><button type="button" role="tab" id="s1" aria-controls="v1" aria-selected="true"><span class="how4__n">01</span><span><b>Centraliza</b><small>Tu local entero, en un sitio.</small></span></button></li>
+        <li><button type="button" role="tab" id="s2" aria-controls="v2" aria-selected="false" tabindex="-1"><span class="how4__n">02</span><span><b>Organiza</b><small>Coordina equipo, stock y finanzas.</small></span></button></li>
+        <li><button type="button" role="tab" id="s3" aria-controls="v3" aria-selected="false" tabindex="-1"><span class="how4__n">03</span><span><b>Controla</b><small>Informes claros para decidir mejor.</small></span></button></li>
+      </ol>
+    </div>
+    <div class="how4__stage reveal">
+      <div class="how4__view" role="tabpanel" id="v1" aria-labelledby="s1">
+        <div class="how4__card">
+          <p class="how4__cap"><svg class="ic" aria-hidden="true"><use href="#i-stack"/></svg>Todo lo que hoy está repartido</p>
+          <div class="how4__chips" aria-hidden="true">
+            <span class="tool"><svg class="ic"><use href="#i-table"/></svg>Hoja de turnos</span>
+            <span class="tool"><svg class="ic"><use href="#i-chat-circle"/></svg>Grupo de mensajes</span>
+            <span class="tool"><svg class="ic"><use href="#i-receipt"/></svg>Cierres en papel</span>
+            <span class="tool"><svg class="ic"><use href="#i-package"/></svg>Recuento de stock</span>
+            <span class="tool"><svg class="ic"><use href="#i-files"/></svg>Gastos sueltos</span>
+          </div>
+          <span class="how4__arrow" aria-hidden="true"><svg class="ic"><use href="#i-arrow-right"/></svg></span>
+          <div class="how4__core" aria-hidden="true"><img src="mark-nocturnos.png" alt="" width="40" height="23"><b>Nocturnos</b><small>Un único lugar</small></div>
+        </div>
+      </div>
+      <div class="how4__view" role="tabpanel" id="v2" aria-labelledby="s2" hidden>
+        <div class="how4__card">
+          <p class="how4__cap"><svg class="ic" aria-hidden="true"><use href="#i-sliders"/></svg>Cada área, en su sitio</p>
+          <ul class="how4__areas" aria-hidden="true">
+            <li><svg class="ic"><use href="#i-users-three"/></svg>Equipo y turnos<span class="chip chip--lime">Planificado</span></li>
+            <li><svg class="ic"><use href="#i-package"/></svg>Inventario y compras<span class="chip">Pedido en borrador</span></li>
+            <li><svg class="ic"><use href="#i-cash-register"/></svg>Operaciones y ventas<span class="chip chip--lime">Cierre registrado</span></li>
+            <li><svg class="ic"><use href="#i-wallet"/></svg>Finanzas<span class="chip chip--warn">Saldo pendiente</span></li>
+          </ul>
+          <span class="chip how4__sample">Datos de ejemplo</span>
+        </div>
+      </div>
+      <div class="how4__view" role="tabpanel" id="v3" aria-labelledby="s3" hidden>
+        <div class="how4__card">
+          <p class="how4__cap"><svg class="ic" aria-hidden="true"><use href="#i-chart-line-up"/></svg>Informes y alertas</p>
+          <svg class="chart" viewBox="0 0 400 110" aria-hidden="true">
+            <g fill="rgba(117,181,255,.22)"><rect x="10" y="60" width="38" height="50" rx="6"/><rect x="66" y="48" width="38" height="62" rx="6"/><rect x="122" y="66" width="38" height="44" rx="6"/><rect x="178" y="36" width="38" height="74" rx="6"/></g>
+            <g fill="#287EE6"><rect x="234" y="14" width="38" height="96" rx="6"/><rect x="290" y="6" width="38" height="104" rx="6"/></g>
+            <rect x="346" y="54" width="38" height="56" rx="6" fill="#75B5FF"/>
+          </svg>
+          <div class="alerts" aria-hidden="true">
+            <div class="alert warn"><svg class="ic"><use href="#i-warning"/></svg>Stock bajo en un producto<small>Ahora</small></div>
+            <div class="alert"><svg class="ic"><use href="#i-bell"/></svg>Informe de la semana disponible<small>Lunes</small></div>
+          </div>
+          <span class="chip how4__sample">Datos de ejemplo</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 07 · FUNCIONALIDADES (V4): rejilla de seis funciones junto a una foto con tarjeta -->
+<section class="section tone-light feat4" id="funcionalidades" aria-labelledby="func-title">
+  <div class="container feat4__grid">
+    <div class="feat4__copy">
+      <div class="section-head reveal">
+        <p class="eyebrow">Funcionalidades</p>
+        <h2 class="h2" id="func-title">Menos tareas sueltas. Más control en cada área.</h2>
+        <p class="lead">Así de fácil es tu día a día con Nocturnos.</p>
+      </div>
+      <ul class="feat4__list">
+        <li class="reveal"><span class="feat4__ic"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg></span><b>Horarios y turnos</b><span>Planifica la semana y sabe quién trabaja.</span></li>
+        <li class="reveal"><span class="feat4__ic"><svg class="ic" aria-hidden="true"><use href="#i-fingerprint"/></svg></span><b>Fichajes del personal</b><span>Entradas y salidas desde el móvil.</span></li>
+        <li class="reveal"><span class="feat4__ic"><svg class="ic" aria-hidden="true"><use href="#i-package"/></svg></span><b>Stock y productos</b><span>Detecta lo que se acaba antes de que falte.</span></li>
+        <li class="reveal"><span class="feat4__ic"><svg class="ic" aria-hidden="true"><use href="#i-truck"/></svg></span><b>Pedidos a proveedores</b><span>Prepáralos con la información delante.</span></li>
+        <li class="reveal"><span class="feat4__ic"><svg class="ic" aria-hidden="true"><use href="#i-receipt"/></svg></span><b>Cierres de caja</b><span>Ventas y propinas de la noche, en el mismo lugar.</span></li>
+        <li class="reveal"><span class="feat4__ic"><svg class="ic" aria-hidden="true"><use href="#i-bell"/></svg></span><b>Informes y alertas</b><span>Lo que necesita tu atención, sin buscarlo.</span></li>
+      </ul>
+    </div>
+    <div class="feat4__media reveal">
+      <figure class="photo feat4__photo" data-photo="figma/v2-funcionalidades.jpg" data-alt="Persona trabajando con un portátil en la mesa de un bar con luz cálida" data-credit="Foto: Ketut Subiyanto · Pexels">
+        <div class="photo__ph"><svg class="ic" aria-hidden="true"><use href="#i-camera"/></svg><b>Foto pendiente</b><span>Gerente revisando la noche desde el portátil.</span></div>
+      </figure>
+      <div class="feat4__float" aria-hidden="true">
+        <div class="mini__line"><b>Cierre del turno</b><span class="chip chip--lime">Cuadrado</span></div>
+        <div class="mini__line"><span>Ventas</span><b>8.420 €</b></div>
+        <div class="mini__line"><span>Propinas</span><b>612 €</b></div>
+        <small>Datos de ejemplo</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 08 · WEB + MÓVIL (V4): dos columnas, lista y foto con teléfono -->
+<section class="section section--gray dev4" aria-labelledby="devices-title">
+  <div class="container dev4__grid">
+    <img class="dev4__img reveal" src="fotos/figma/v2-movil-dispositivo.webp" alt="Bartender preparando un cóctel junto a la app móvil de Nocturnos con su turno de hoy" width="420" height="505" loading="lazy">
+    <div class="dev4__copy">
+      <div class="section-head reveal">
+        <p class="eyebrow">Web + móvil</p>
+        <h2 class="h2" id="devices-title">Tu negocio conectado. Tu equipo siempre en sincronía.</h2>
+        <p class="lead">Tú diriges desde la web. Tu equipo trabaja desde el móvil.</p>
+      </div>
+      <div class="dev4__cols">
+        <div class="dev4__col reveal">
+          <h3><svg class="ic" aria-hidden="true"><use href="#i-desktop"/></svg>Web</h3>
+          <p class="muted">Para dirección: todo el negocio de un vistazo.</p>
+          <ul class="checks"><li><svg class="ic" aria-hidden="true"><use href="#i-check-circle"/></svg>Gestión global</li><li><svg class="ic" aria-hidden="true"><use href="#i-check-circle"/></svg>Establecimientos</li><li><svg class="ic" aria-hidden="true"><use href="#i-check-circle"/></svg>Equipos</li><li><svg class="ic" aria-hidden="true"><use href="#i-check-circle"/></svg>Operaciones</li></ul>
+        </div>
+        <div class="dev4__col reveal">
+          <h3><svg class="ic" aria-hidden="true"><use href="#i-device-mobile"/></svg>Móvil</h3>
+          <p class="muted">Para el equipo: su turno, en el bolsillo.</p>
+          <ul class="checks"><li><svg class="ic" aria-hidden="true"><use href="#i-check-circle"/></svg>Horarios</li><li><svg class="ic" aria-hidden="true"><use href="#i-check-circle"/></svg>Turnos</li><li><svg class="ic" aria-hidden="true"><use href="#i-check-circle"/></svg>Fichajes</li><li><svg class="ic" aria-hidden="true"><use href="#i-check-circle"/></svg>Actividad diaria</li></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 09 · BENEFICIOS (V4): rejilla de baldosas sobre azul de marca -->
+<section class="section tone-blue ben4" aria-labelledby="benefits-title">
+  <div class="container">
+    <div class="section-head section-head--center reveal">
+      <p class="eyebrow">Beneficios</p>
+      <h2 class="h2" id="benefits-title">Una plataforma para tener todo tu negocio bajo control.</h2>
+    </div>
+    <ul class="ben4__tiles">
+      <li class="reveal"><svg class="ic" aria-hidden="true"><use href="#i-stack"/></svg><h3>Adiós a las herramientas sueltas</h3><p>Hojas, mensajes y papeles, en un único lugar.</p></li>
+      <li class="reveal"><svg class="ic" aria-hidden="true"><use href="#i-sliders"/></svg><h3>Mayor control operativo</h3><p>Turnos, stock, ventas y cierres, a la vista.</p></li>
+      <li class="reveal"><svg class="ic" aria-hidden="true"><use href="#i-users-three"/></svg><h3>Equipos mejor coordinados</h3><p>Cada uno sabe cuándo trabaja.</p></li>
+      <li class="reveal"><svg class="ic" aria-hidden="true"><use href="#i-squares-four"/></svg><h3>Información centralizada</h3><p>Personas, operaciones y finanzas conectadas entre sí.</p></li>
+      <li class="reveal"><svg class="ic" aria-hidden="true"><use href="#i-wallet"/></svg><h3>Visibilidad financiera</h3><p>Gastos, pagos y saldos, sin papeles.</p></li>
+      <li class="reveal"><svg class="ic" aria-hidden="true"><use href="#i-globe"/></svg><h3>Gestión desde cualquier lugar</h3><p>Web y móvil. Tu negocio, donde estés.</p></li>
+      <li class="reveal"><svg class="ic" aria-hidden="true"><use href="#i-lock-key"/></svg><h3>Permisos por persona</h3><p>Cada rol ve solo lo suyo.</p></li>
+      <li class="reveal"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg><h3>Pensado para la noche</h3><p>Turnos de madrugada y cierres cada noche.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- 10 · DIFERENCIACIÓN -->
+<section class="section tone-light diff3" aria-labelledby="diff-title">
+  <div class="container">
+    <div class="diff3__head reveal">
+      <p class="eyebrow">Por qué Nocturnos</p>
+      <h2 class="h2" id="diff-title">Hecho para cómo trabaja tu negocio.</h2>
+      <p class="lead">Nada de software genérico. Nocturnos está hecho para la noche: turnos de madrugada, equipos que rotan, stock que vuela y cierres diarios.</p>
+    </div>
+    <div class="bento">
+      <figure class="photo bento__photo reveal" data-photo="figma/v2-porque.jpg" data-alt="Dos bartenders sirviendo un cóctel juntos en la barra de un bar por la noche" data-credit="Foto: Andrea Mosti · Pexels">
+        <div class="photo__ph"><svg class="ic" aria-hidden="true"><use href="#i-camera"/></svg><b>Foto pendiente</b><span>Equipo trabajando durante el servicio.</span><small>fotos/equipo.jpg</small></div>
+        <figcaption class="bento__cap">Turnos de madrugada, equipos que rotan, cierres cada noche.</figcaption>
+      </figure>
+      <div class="bento__card reveal"><span class="bento__ic"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg></span><h3>Pensado para la operativa nocturna</h3><p>Turnos y fichajes a la medida de tu equipo.</p></div>
+      <div class="bento__card reveal"><span class="bento__ic"><svg class="ic" aria-hidden="true"><use href="#i-squares-four"/></svg></span><h3>Todas las áreas conectadas</h3><p>Seis áreas de gestión en una sola plataforma.</p></div>
+      <div class="bento__card reveal"><span class="bento__ic"><svg class="ic" aria-hidden="true"><use href="#i-lock-key"/></svg></span><h3>Permisos por persona</h3><p>Cada rol ve solo lo suyo.</p></div>
+      <div class="bento__card reveal"><span class="bento__ic"><svg class="ic" aria-hidden="true"><use href="#i-device-mobile"/></svg></span><h3>Web para dirigir, móvil para el turno</h3><p>Cada persona, la vista que necesita.</p></div>
+    </div>
+    <div class="diff3__cta reveal"><a class="btn btn--primary btn--lg" href="#contacto" data-cta="diferenciacion">Pide tu demo <svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></a></div>
+  </div>
+</section>
+
+
+<!-- 12 · CTA FINAL + FORMULARIO -->
+<section class="section dark final" id="contacto" aria-labelledby="final-title">
+  <img class="skyline skyline--final" src="skyline.png" alt="" width="1366" height="148" loading="lazy">
+  <div class="container final__grid">
+    <div class="final__copy reveal">
+      <p class="eyebrow">Solicita una demo</p>
+      <h2 class="h2" id="final-title">Tu negocio, completo y a la vista.</h2>
+      <p class="lead">Te enseñamos a conectar todo tu negocio.</p>
+      <ul>
+        <li><svg class="ic" aria-hidden="true"><use href="#i-check-circle"/></svg>Demo adaptada a tu local.</li>
+        <li><svg class="ic" aria-hidden="true"><use href="#i-check-circle"/></svg>Respuestas claras a tus dudas.</li>
+        <li><svg class="ic" aria-hidden="true"><use href="#i-check-circle"/></svg>Sin compromiso.</li>
+      </ul>
+    </div>
+
+    <div class="form-slot reveal" id="form-slot">
+    <!-- Envío: sin backend en este repositorio. Si data-endpoint tiene una URL, main.js envía los datos por POST (JSON). -->
+    <form class="form" id="demo-form" novalidate data-endpoint="">
+      <h3 id="form-title">Pide tu demo</h3>
+      <div class="form__row">
+        <div class="field">
+          <label for="f-name">Nombre</label>
+          <input id="f-name" enterkeyhint="next" name="nombre" type="text" autocomplete="name" required minlength="2" aria-describedby="e-name">
+          <p class="field__error" id="e-name" aria-live="polite"></p>
+        </div>
+        <div class="field">
+          <label for="f-business">Negocio</label>
+          <input id="f-business" enterkeyhint="next" name="negocio" type="text" autocomplete="organization" required minlength="2" aria-describedby="e-business">
+          <p class="field__error" id="e-business" aria-live="polite"></p>
+        </div>
+      </div>
+      <div class="form__row">
+        <div class="field">
+          <label for="f-email">Email</label>
+          <input id="f-email" enterkeyhint="next" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="e-email">
+          <p class="field__error" id="e-email" aria-live="polite"></p>
+        </div>
+        <div class="field">
+          <label for="f-phone">Teléfono <span class="opt">(opcional)</span></label>
+          <input id="f-phone" enterkeyhint="next" name="telefono" type="tel" autocomplete="tel" inputmode="tel" aria-describedby="e-phone">
+          <p class="field__error" id="e-phone" aria-live="polite"></p>
+        </div>
+      </div>
+      <div class="field">
+        <label for="f-type">Tipo de negocio</label>
+        <select id="f-type" name="tipo" required aria-describedby="e-type">
+          <option value="">Selecciona una opción</option>
+          <option>Discoteca</option>
+          <option>Bar o lounge</option>
+          <option>Restaurante</option>
+          <option>Grupo de hostelería</option>
+          <option>Otro</option>
+        </select>
+        <p class="field__error" id="e-type" aria-live="polite"></p>
+      </div>
+      <div class="field">
+        <label for="f-msg">¿Qué te gustaría ver? <span class="opt">(opcional)</span></label>
+        <textarea id="f-msg" name="mensaje" rows="3" maxlength="800"></textarea>
+      </div>
+      <label class="consent">
+        <input id="f-consent" name="consentimiento" type="checkbox" required aria-describedby="e-consent">
+        <span>Acepto que Nocturnos use estos datos para contactarme sobre la demo, según la <a href="#legal-privacidad">política de privacidad</a>.</span>
+      </label>
+      <p class="field__error" id="e-consent" aria-live="polite"></p>
+      <button class="btn btn--primary" type="submit">Contáctanos <svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+      <p class="form__status" id="form-status" role="status" aria-live="polite"></p>
+    </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- 13 · FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__about">
+        <a href="#top" class="logo" aria-label="Nocturnos, volver arriba"><img src="logo-nocturnos.png" alt="" width="190" height="12"></a>
+        <p>Gestión inteligente para hostelería y ocio nocturno. Run the night. Know your business.</p>
+      </div>
+      <nav aria-label="Navegación del pie">
+        <h4>Producto</h4>
+        <ul>
+          <li><a href="#plataforma">Plataforma</a></li>
+          <li><a href="#funcionalidades">Funcionalidades</a></li>
+          <li><a href="#como-funciona">Cómo funciona</a></li>
+          <li><a href="#sectores">Sectores</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="#contacto" data-cta="footer">Pide tu demo</a></li>
+          <li><a href="#contacto">Formulario de contacto</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Plataforma</h4>
+        <ul>
+          <li><a href="https://nocturnos.itsquery.com" rel="noopener">Acceder</a></li>
+          <li><a href="#plataforma">Web y móvil</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© <span id="year">2026</span> Nocturnos. Todos los derechos reservados.</p>
+      <!-- Enlaces legales: sustituir por las páginas legales reales antes de publicar. -->
+      <ul class="footer__legal">
+        <li><a href="#" id="legal-aviso" data-pending="aviso-legal">Aviso legal</a></li>
+        <li><a href="#" id="legal-privacidad" data-pending="privacidad">Privacidad</a></li>
+        <li><a href="#" id="legal-cookies" data-pending="cookies">Cookies</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<!-- Ventana emergente de demo: main.js mueve aquí el formulario al pulsar cualquier «Solicitar demo» -->
+<dialog class="modal" id="demo-modal" aria-labelledby="form-title">
+  <div class="modal__body">
+    <button class="modal__close" type="button" aria-label="Cerrar formulario"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button>
+  </div>
+</dialog>
+
+<!-- Barra de acción fija en móvil (versión 3): aparece al pasar la cabecera y se oculta junto al formulario -->
+<div class="mbar" id="mbar" aria-hidden="true">
+  <a class="btn btn--primary" href="#contacto" data-cta="barra-movil" tabindex="-1">Pide tu demo</a>
+  <a class="btn btn--ghost" href="https://nocturnos.itsquery.com" rel="noopener" tabindex="-1">Acceder</a>
+</div>
+
+<script src="main.js" defer></script>
+<script src="v3.js" defer></script>
+<script src="v4.js" defer></script>
+</body>
+</html>
